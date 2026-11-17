@@ -15,6 +15,10 @@
 @endpush
 
 @section('content')
+    @php
+        // TRAMITES NACIONALES (sin restricción de municipio). Debe coincidir con user-home.blade.php
+        $tramitesNacionales = ['LIDC', 'RDLC', 'DDLC', 'CLPME', 'MAINI'];
+    @endphp
 
     <div class="admin-home mt-2" data-content="natural">
         <div class="row justify-content-between">
@@ -61,6 +65,19 @@
                                     <input type="hidden" name="vehiculo" value="{{$vehiculo}}">
                                     <input type="hidden" name="categorias-licencia" value="">
                                     <div class="modal-body modal-body-govco" style="margin: 12px 0px !important">
+                                        @if (! in_array($tramite->codigo, $tramitesNacionales) && ! $advertenciaVista)
+                                        <div id="solo-zulia-nueva">
+                                            <div style="margin: 0 !important;max-width: 100% !important;" class="toast container-toast-govco error show" role="alert" aria-live="assertive" aria-atomic="true">
+                                                <div class="toast-header toast-header-error-govco xl">
+                                                    <span class="ascii-icon">⚠</span>
+                                                    <strong class="me-auto toast-title-govco"> Advertencia</strong>
+                                                </div>
+                                                <div class="toast-body toast-body-govco">
+                                                    <p>Este trámite sólo se puede realizar para vehículos matriculados en el municipio del Zulia, Norte de Santander.</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        @endif
                                         <div class="row">
                                             @if ($vehiculo !== 'TODOS')
                                             <p>

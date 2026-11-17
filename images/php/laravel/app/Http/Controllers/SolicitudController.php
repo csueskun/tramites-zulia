@@ -42,11 +42,15 @@ class SolicitudController extends Controller
     public function nuevaIndex($tramite_id, $vehiculo = 'TODOS', $persona = 'TODOS')
     {
         $tramite = Tramite::findOrFail($tramite_id);
-        return view('solicitudes.nueva', compact('tramite', 'vehiculo', 'persona'));
+        // true when the user already saw the Zulia warning in the user-home modal (flag set by nuevaPost)
+        $advertenciaVista = session()->pull('solo_zulia_visto') == $tramite->id;
+        return view('solicitudes.nueva', compact('tramite', 'vehiculo', 'persona', 'advertenciaVista'));
     }
     public function nuevaPost(Request $request)
     {
         $input = $request->all();
+        // The modal form is only submitted after user-home displayed the Zulia warning
+        session(['solo_zulia_visto' => (int) $input['tramite_id']]);
         return redirect()->route('user.solicitudes.nueva', [
             'tramite_id' => $input['tramite_id'],
             'vehiculo' => $input['vehiculo'],
