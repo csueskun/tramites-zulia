@@ -1,6 +1,6 @@
 @extends('components.layout')
 
-@section('title', 'Crear nuevo usuario')
+@section('title', 'Verificar correo')
 
 @push('breadcrumb')
 <li class="breadcrumb-item-govco"><a href="/login">Inicio de sesión</a></li>
@@ -67,7 +67,7 @@
                 <input type="hidden" name="email" value="{{ old('email') }}">
                 <div class="row">
                     <div class="entradas-de-texto-govco col-lg-12 px-2">
-                        <label for="email_alternativo">Si desea recibir el código de verificación en otra dirección de correo electrónico, por favor ingréselo a continuación:</label>
+                        <p>Si desea recibir el código de verificación en otra dirección de correo electrónico, por favor ingréselo a continuación:</p>
                         <label for="email_alternativo">Correo alternativo *</label>
                         <div class="container-input-texto-govco">
                             <input required type="email" name="email_alternativo" id="email_alternativo" aria-required="true" class="@error('email_alternativo') error @enderror" value="{{ old('email_alternativo') }}">

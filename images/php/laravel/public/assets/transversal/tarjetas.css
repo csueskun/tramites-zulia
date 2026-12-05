@@ -1,0 +1,12 @@
+/* Títulos de las tarjetas (trámites y administración).
+   Son h2 para cumplir CC8 (sin saltos de nivel) pero conservan el aspecto
+   original de h4/h5: 16px, azul cobalt (rgb(9, 67, 181)), peso 500. */
+.tramite-card-titulo {
+    font-size: 16px;
+    color: rgb(9, 67, 181);
+    font-weight: 500;
+    line-height: 19.2px;
+    margin: 0;
+    text-align: center;
+    width: auto;
+}

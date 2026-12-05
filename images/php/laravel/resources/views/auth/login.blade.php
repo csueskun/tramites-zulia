@@ -2,7 +2,6 @@
 
 @section('title', 'Inicio de sesión')
 
-<x-s2mc-button element="email" />
 
 @push('breadcrumb')
 <li class="breadcrumb-item-govco active" aria-current="page">Inicio de sesión</li>
@@ -18,7 +17,7 @@
     <div class="card-body">
             <h1 style="font-size: 2.2em">Inicio de sesión</h1>
             <div class="login-label-govco mt-4">
-                <p>Los campos marcados con <span aria-require d="true">*</span> son obligatorios</p>
+                <p>Los campos marcados con <span aria-hidden="true">*</span> son obligatorios</p>
             </div>
             <div class="container-login-opcion-govco" data-container-persona="natural">
                 <form method="POST" action="/login">
@@ -38,7 +37,7 @@
                         <div class="entradas-de-texto-govco mt-4">
                             <label id="valor-login" for="password">Contraseña*</label>
                             <div class="input-container actived-events-govco">
-                                <input type="password" name="password" id="password" aria-describedby="password-note" aria-required="true" aria-invalid="{{ $errors->has('email') ? 'true' : 'false' }}" placeholder="******" minlength="4" typedata="password" value="" onkeyup="this.setAttribute('value', this.value);" class="@error('password') error @enderror">
+                                <input type="password" name="password" id="password" aria-describedby="password-note" aria-required="true" aria-invalid="{{ $errors->has('password') ? 'true' : 'false' }}" placeholder="******" minlength="4" typedata="password" value="" onkeyup="this.setAttribute('value', this.value);" class="@error('password') error @enderror">
                                 <button id="togglePassword" type="button" class="govco-icon govco-eye-slash" aria-label="Mostrar contraseña"></button>
                                 <span class="govco-svg govco-check-circle success" aria-label="Válido" aria-hidden="true"></span>      
                                 <span class="govco-svg govco-exclamation-circle error" aria-label="Inválido" aria-hidden="true"></span>

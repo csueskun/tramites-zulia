@@ -1,6 +1,6 @@
 @extends('components.layout')
 
-@section('title', 'Recuperar contraseña')
+@section('title', 'Tutoriales de trámites')
 
 @push('breadcrumb')
     <li class="breadcrumb-item-govco active" aria-current="page">Tutoriales</li>

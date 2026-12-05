@@ -1,6 +1,6 @@
 @extends('components.layout')
 
-@section('title', 'Recuperar contraseña')
+@section('title', 'Términos y condiciones')
 
 @push('breadcrumb')
     <li class="breadcrumb-item-govco active" aria-current="page">Términos y condiciones</li>

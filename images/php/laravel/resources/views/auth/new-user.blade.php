@@ -2,7 +2,6 @@
 
 @section('title', 'Crear nuevo usuario')
 
-<x-s2mc-button element="nombres" />
 
 @push('breadcrumb')
 <li class="breadcrumb-item-govco"><a href="/login">Inicio de sesión</a></li>
@@ -146,10 +145,10 @@
                     </div>
                     <div class="row">
                         <div class="entradas-de-texto-govco col-lg-6 px-2 mt-4">
-                            <label for="email">Contraseña*</label>
+                            <label for="password">Contraseña*</label>
                             <div class="input-container actived-events-govco">
                                 <!-- <input data-confirm-input="password_confirmation" typeData="mypassword" type="password" required name="password" id="password" placeholder="Ejemplo: ********" aria-required="true" maxlength="20" class="@error('password') error @enderror"> -->
-                                <input data-confirm-input="password_confirmation" type="password" name="password" id="password" aria-describedby="password-note" aria-required="true" aria-invalid="{{ $errors->has('email') ? 'true' : 'false' }}" placeholder="******" minlength="4" typedata="password" value="" onkeyup="this.setAttribute('value', this.value);" class="@error('password') error @enderror">
+                                <input data-confirm-input="password_confirmation" type="password" name="password" id="password" aria-describedby="password-note" aria-required="true" aria-invalid="{{ $errors->has('password') ? 'true' : 'false' }}" placeholder="******" minlength="4" typedata="password" value="" onkeyup="this.setAttribute('value', this.value);" class="@error('password') error @enderror">
                                 <button id="togglePassword" type="button" class="govco-icon govco-eye-slash" aria-label="Mostrar contraseña"></button>
                                 <span class="govco-svg govco-check-circle success" aria-label="Válido" aria-hidden="true"></span>
                                 <span class="govco-svg govco-exclamation-circle error" aria-label="Inválido" aria-hidden="true"></span>

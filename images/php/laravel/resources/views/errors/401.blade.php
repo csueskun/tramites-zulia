@@ -10,7 +10,7 @@
     <div class="new-user-content mt-2">
         <div class="row justify-content-between">
             <div class="col-lg-8">
-                <h3 class="">401 - No autorizado</h3>
+                <h1 class="">401 - No autorizado</h1>
                 <div class="container-login-alerta-juridica-govco">
                     <div class="icon-informacion-login-govco"></div>
                 </div>

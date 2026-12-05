@@ -62,7 +62,7 @@
                             data-tramite-estampillas="{{ json_encode(array_values($tramite->estampillas->toArray())) }}"
                             data-tramite-requerimientos="{{ json_encode(array_values($tramite->requerimientos->toArray())) }}">
                             <div class="header-tarjeta-govco">
-                                <h4>{{ $tramite->nombre }}</h4>
+                                <h2 class="h4">{{ $tramite->nombre }}</h2>
                             </div>
                             <hr>
                             <div class="body-tarjeta-govco">
@@ -110,8 +110,8 @@
                                         </div>
                                     </div>
                                 </div>
-                                <p><div class="radio-seleccion-govco" data-tramite-field="personas"></div></p>
-                                <p><div class="radio-seleccion-govco" data-tramite-field="vehiculos"></div></p>
+                                <div class="radio-seleccion-govco" data-tramite-field="personas"></div>
+                                <div class="radio-seleccion-govco" data-tramite-field="vehiculos"></div>
                                 <table class="table table-general fix tabla-govco actived-events-govco min" id="requerimientos-table">
                                     <thead>
                                         <tr>
@@ -268,7 +268,7 @@
                       <div class="modal-icon">
                         <span class="govco-icon govco-info-circle"></span>
                       </div>
-                      <h3 class="modal-title-govco confirmation-govco">
+                      <h2 class="modal-title-govco confirmation-govco h3">
                         Tener en cuenta
                       </h3>
                       <p class="modal-text-govco modal-text-center-govco">
@@ -300,7 +300,7 @@
                     <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
                 </div>
                 <div class="modal-body">
-                    <h3 class="modal-title-govco mb-4" id="infoModalLabel">Tener en cuenta</h3>
+                    <h2 class="modal-title-govco mb-4 h3" id="infoModalLabel">Tener en cuenta</h2>
                     <p class="modal-text-govco">A continuación, encontrarás los trámites disponibles para realizar en la plataforma. Recuerde que cada
                         trámite se debe seleccionar de manera individual.
                         <br>

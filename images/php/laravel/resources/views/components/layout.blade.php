@@ -15,6 +15,7 @@
     <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.1/css/all.css"
         integrity="sha384-50oBUHEmvpQ+1lW4y57PTFmhCaXp0ML5d60M1M7uH2+nqUivzIebhndOJK28anvf" crossorigin="anonymous">
     <link href="{{ asset('assets/transversal/area-servicio.css') }}" rel="stylesheet" type="text/css">
+    <link href="{{ asset('assets/transversal/tarjetas.css') }}" rel="stylesheet" type="text/css">
     <link rel="stylesheet" href="{{ asset('assets/form/fix.css') }}">
     <!-- 
     <link href="{{ asset('assets/transversal/alerta-notificacion.css') }}" rel="stylesheet" type="text/css">
@@ -30,7 +31,7 @@
 </head>
 
 <body>
-    <div class="card-body p-0">
+    <header class="card-body p-0">
         <div class="barra-superior-govco">
             <a href="https://www.gov.co/" target="_blank" rel=noopener
                 aria-label="Portal del Estado Colombiano - GOV.CO"></a>
@@ -54,10 +55,10 @@
           </div>
         </div>
         <div class="border-bottom-govco"></div>
-    </div>
+    </header>
 
-    @yield('skip-to-main-content')
-    <div class="card no-border-bottom" id="main-content">
+    <x-s2mc-button />
+    <main class="card no-border-bottom" id="main-content" tabindex="-1">
         <div class="card-body p-4 pt-0">
             <div class="col-lg-12 p-4 text-start">
                 <nav aria-label="Miga de pan predeterminada de dos niveles">
@@ -79,9 +80,9 @@
                 @endif
             </div>
         </div>
-    </div>
+    </main>
 
-    <div class="pie-pagina-govco">
+    <footer class="pie-pagina-govco">
         <div class="first-section">
             <h3>Gobernación de Norte de Santander</h3>
             <div class="logo-container">
@@ -153,7 +154,7 @@
             <span class="separator"></span>
             <a href="https://www.gov.co/" target="_blank"><span class="govco-logo"></span></a>
         </div>
-    </div>
+    </footer>
 
     <div id="cookie-banner" class="cookie-banner-govco" style="display: none;">
         <div class="cookie-content">
@@ -228,7 +229,10 @@
     <script src="{{ asset('assets/transversal/barra-accesibilidad.js') }}"></script>
     <script>
         var firstTab = true;
-        document.addEventListener('focusin', function () {
+        document.addEventListener('focusin', function (event) {
+            // El foco que Bootstrap mueve dentro de un modal abierto no cuenta como navegación:
+            // así el botón de saltar sigue disponible en la primera tabulación del usuario.
+            if (event.target.closest && event.target.closest('.modal.show')) return;
             firstTab = false;
         });
         document.addEventListener('keydown', function (event) {

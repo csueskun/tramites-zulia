@@ -6,7 +6,6 @@
     <link rel="stylesheet" href="{{ asset('assets/general/linea-avance2.css') }}">
 @endpush
 
-<x-s2mc-button element="nombres" />
 
 @push('breadcrumb')
     <li class="breadcrumb-item-govco"><a href="/">Trámites</a></li>
@@ -97,7 +96,7 @@
                                             @endif
                                         </div>
                                         <div class="login-label-govco mt-4">
-                                            <p>Los campos marcados con <span aria-require d="true">*</span> son obligatorios</p>
+                                            <p>Los campos marcados con <span aria-hidden="true">*</span> son obligatorios</p>
                                         </div>
                                         <div class="row">
                                             <div class="col-lg-9">
@@ -230,7 +229,7 @@
                                                 </tr>
                                             </table>
                                         </div>
-                                        <span class="error-texto-govco alert-entradas-de-texto-govco" role="alert" aria-live="assertive"></span>
+                                        <span class="error-texto-govco alert-entradas-de-texto-govco"></span>
                                     </div>
 
                                     <div class="col-lg-12">
@@ -246,7 +245,7 @@
                                                 </tr>
                                             </table>
                                         </div>
-                                        <span class="error-texto-govco alert-entradas-de-texto-govco" role="alert" aria-live="assertive"></span>
+                                        <span class="error-texto-govco alert-entradas-de-texto-govco"></span>
                                     </div>
 
                                     <div class="col-lg-6 mb-4">
