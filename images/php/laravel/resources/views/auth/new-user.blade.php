@@ -39,7 +39,7 @@
                         <div class="entradas-de-texto-govco col-lg-12 px-2 mt-4">
                             <label for="nombres">Nombres*</label>
                             <div class="input-container actived-events-govco">
-                                <input typeData="onlyText" required type="text" name="nombres" id="nombres" aria-invalid="{{ $errors->has('nombres') ? 'true' : 'false' }}" placeholder="Ejemplo: Pedro" aria-required="true" class="@error('nombres') error @enderror" value="{{ old('nombres') }}" onkeyup="this.setAttribute('value', this.value);" aria-describedby="nombres-note">
+                                <input typeData="onlyText" required type="text" name="nombres" id="nombres" autocomplete="given-name" aria-invalid="{{ $errors->has('nombres') ? 'true' : 'false' }}" placeholder="Ejemplo: Pedro" aria-required="true" class="@error('nombres') error @enderror" value="{{ old('nombres') }}" onkeyup="this.setAttribute('value', this.value);" aria-describedby="nombres-note">
                                 <span class="govco-svg govco-check-circle success" aria-label="Válido" aria-hidden="true"></span>
                                 <span class="govco-svg govco-exclamation-circle error" aria-label="Inválido" aria-hidden="true"></span>
                             </div>
@@ -52,7 +52,7 @@
                         <div class="entradas-de-texto-govco col-lg-12 px-2 mt-4">
                             <label for="apellidos">Apellidos*</label>
                             <div class="input-container actived-events-govco">
-                                <input typeData="onlyText" required type="text" name="apellidos" id="apellidos" aria-invalid="{{ $errors->has('apellidos') ? 'true' : 'false' }}" placeholder="Ejemplo: Perez" aria-required="true" class="@error('apellidos') error @enderror" value="{{ old('apellidos') }}" onkeyup="this.setAttribute('value', this.value);" aria-describedby="apellidos-note">
+                                <input typeData="onlyText" required type="text" name="apellidos" id="apellidos" autocomplete="family-name" aria-invalid="{{ $errors->has('apellidos') ? 'true' : 'false' }}" placeholder="Ejemplo: Perez" aria-required="true" class="@error('apellidos') error @enderror" value="{{ old('apellidos') }}" onkeyup="this.setAttribute('value', this.value);" aria-describedby="apellidos-note">
                                 <span class="govco-svg govco-check-circle success" aria-label="Válido" aria-hidden="true"></span>
                                 <span class="govco-svg govco-exclamation-circle error" aria-label="Inválido" aria-hidden="true"></span>
                             </div>
@@ -121,7 +121,7 @@
                         <div class="entradas-de-texto-govco actived-events-govco col-lg-6 px-2 mt-4">
                             <label for="documento">Documento*</label>
                             <div class="input-container actived-events-govco">
-                                <input typeData="documento" data-tipo="tipo_documento_input" required type="text" name="documento" id="documento" aria-invalid="{{ $errors->has('documento') ? 'true' : 'false' }}" placeholder="Ejemplo: 123456" aria-required="true" class="@error('documento') error @enderror" value="{{ old('documento') }}" onkeyup="this.setAttribute('value', this.value);" aria-describedby="documento-note">
+                                <input typeData="documento" data-tipo="tipo_documento_input" required type="text" name="documento" id="documento" autocomplete="off" aria-invalid="{{ $errors->has('documento') ? 'true' : 'false' }}" placeholder="Ejemplo: 123456" aria-required="true" class="@error('documento') error @enderror" value="{{ old('documento') }}" onkeyup="this.setAttribute('value', this.value);" aria-describedby="documento-note">
                                 <span class="govco-svg govco-check-circle success" aria-label="Válido" aria-hidden="true"></span>
                                 <span class="govco-svg govco-exclamation-circle error" aria-label="Inválido" aria-hidden="true"></span>
                             </div>
@@ -134,7 +134,7 @@
                         <div class="entradas-de-texto-govco col-lg-12 px-2 mt-4">
                             <label for="email">Correo electrónico*</label>
                             <div class="input-container actived-events-govco">
-                                <input required type="mail" name="email" id="email" aria-invalid="{{ $errors->has('email') ? 'true' : 'false' }}" placeholder="Ejemplo: correo@email.com" typedata="mail" aria-required="true" class="@error('email') error @enderror" value="{{ old('email') }}" onkeyup="this.setAttribute('value', this.value);" aria-describedby="email-note">
+                                <input required type="mail" name="email" id="email" autocomplete="email" aria-invalid="{{ $errors->has('email') ? 'true' : 'false' }}" placeholder="Ejemplo: correo@email.com" typedata="mail" aria-required="true" class="@error('email') error @enderror" value="{{ old('email') }}" onkeyup="this.setAttribute('value', this.value);" aria-describedby="email-note">
                                 <span class="govco-svg govco-check-circle success" aria-label="Válido" aria-hidden="true"></span>
                                 <span class="govco-svg govco-exclamation-circle error" aria-label="Inválido" aria-hidden="true"></span>
                             </div>
@@ -148,7 +148,7 @@
                             <label for="password">Contraseña*</label>
                             <div class="input-container actived-events-govco">
                                 <!-- <input data-confirm-input="password_confirmation" typeData="mypassword" type="password" required name="password" id="password" placeholder="Ejemplo: ********" aria-required="true" maxlength="20" class="@error('password') error @enderror"> -->
-                                <input data-confirm-input="password_confirmation" type="password" name="password" id="password" aria-describedby="password-note" aria-required="true" aria-invalid="{{ $errors->has('password') ? 'true' : 'false' }}" placeholder="******" minlength="4" typedata="password" value="" onkeyup="this.setAttribute('value', this.value);" class="@error('password') error @enderror">
+                                <input data-confirm-input="password_confirmation" type="password" name="password" id="password" autocomplete="new-password" aria-describedby="password-note" aria-required="true" aria-invalid="{{ $errors->has('password') ? 'true' : 'false' }}" placeholder="******" minlength="4" typedata="password" value="" onkeyup="this.setAttribute('value', this.value);" class="@error('password') error @enderror">
                                 <button id="togglePassword" type="button" class="govco-icon govco-eye-slash" aria-label="Mostrar contraseña"></button>
                                 <span class="govco-svg govco-check-circle success" aria-label="Válido" aria-hidden="true"></span>
                                 <span class="govco-svg govco-exclamation-circle error" aria-label="Inválido" aria-hidden="true"></span>
@@ -160,7 +160,7 @@
                         <div class="entradas-de-texto-govco col-lg-6 px-2 mt-4">
                             <label for="password_confirmation">Confirmar Contraseña*</label>
                             <div class="input-container actived-events-govco">
-                                <input typeData="confirm" data-password-input="password" type="password" required name="password_confirmation" id="password_confirmation" placeholder="Ejemplo: ********" aria-required="true" maxlength="20" class="@error('password') error @enderror">
+                                <input typeData="confirm" data-password-input="password" type="password" required name="password_confirmation" id="password_confirmation" autocomplete="new-password" placeholder="Ejemplo: ********" aria-required="true" maxlength="20" class="@error('password') error @enderror">
                                 <span class="govco-svg govco-check-circle success" aria-label="Válido" aria-hidden="true"></span>
                                 <span class="govco-svg govco-exclamation-circle error" aria-label="Inválido" aria-hidden="true"></span>
                             </div>

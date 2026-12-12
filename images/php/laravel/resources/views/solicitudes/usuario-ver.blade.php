@@ -202,12 +202,12 @@ if($solicitud->tramite_id !== 3) {
                     <div class="modal-content modal-content-govco">
                         <div class="modal-header modal-header-govco">
                             <a href="javascript:void(0)" role="button" data-bs-dismiss="modal" class="close-btn-modal"
-                                aria-label="Close" aria-expanded="false" onclick="closeModal('modal_enviar_cupl')">
+                                aria-label="Cerrar" aria-expanded="false" onclick="closeModal('modal_enviar_cupl')">
                                 <span class="modal-close-govco govco-times"></span>
                             </a>
                         </div>
                         <div class="modal-body modal-body-govco" style="margin: 12px 40px !important">
-                            <h3 class="modal-title-govco mb-4">Anexar constancias de pago</h3>
+                            <h2 class="modal-title-govco mb-4 h3">Anexar constancias de pago</h2>
                             <div class="row">
                                 @if ($solicitud->tramite_id !== 3)
                                 <div class="col-lg-12">

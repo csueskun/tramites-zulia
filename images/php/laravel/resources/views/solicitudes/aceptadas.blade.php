@@ -143,12 +143,12 @@
                 <div class="modal-content modal-content-govco">
                     <div class="modal-header modal-header-govco">
                         <a href="javascript:void(0)" role="button" data-bs-dismiss="modal" class="close-btn-modal"
-                            aria-label="Close" aria-expanded="false" onclick="closeModal('modal_ver_mas')">
+                            aria-label="Cerrar" aria-expanded="false" onclick="closeModal('modal_ver_mas')">
                             <span class="modal-close-govco govco-times"></span>
                         </a>
                     </div>
                     <div class="modal-body modal-body-govco">
-                        <h3 class="modal-title-govco mb-4">Detalle de la solicitud</h3>
+                        <h2 class="modal-title-govco mb-4 h3">Detalle de la solicitud</h2>
                         <div class="row">
                             <div class="col-lg-5">
                                 <span class="modal-text-govco"><strong>Radicado:</strong></span>
@@ -235,12 +235,12 @@
                     <div class="modal-content modal-content-govco">
                         <div class="modal-header modal-header-govco">
                             <a href="javascript:void(0)" role="button" data-bs-dismiss="modal" class="close-btn-modal"
-                                aria-label="Close" aria-expanded="false" onclick="closeModal('modal_enviar_recibo')">
+                                aria-label="Cerrar" aria-expanded="false" onclick="closeModal('modal_enviar_recibo')">
                                 <span class="modal-close-govco govco-times"></span>
                             </a>
                         </div>
                         <div class="modal-body modal-body-govco">
-                            <h3 class="modal-title-govco mb-4">Enviar recibo de pago</h3>
+                            <h2 class="modal-title-govco mb-4 h3">Enviar recibo de pago</h2>
                             <div class="row">
                                 <div class="col-lg-12">
                                     <div class="container-carga-de-archivo-govco">
@@ -285,7 +285,11 @@
 
                         <div class="modal-footer-govco">
                             <div class="modal-buttons-govco d-flex justify-content-center">
-                                <button type="submit" disabled="disabled" class="btn btn-primary btn-modal-govco">
+                                <p class="modal-text-govco text-center w-100" id="ayuda-enviar-recibo">
+                                    Para habilitar el botón "Enviar" debe cargar un archivo válido.
+                                </p>
+                                <button type="submit" disabled="disabled" class="btn btn-primary btn-modal-govco"
+                                    aria-describedby="ayuda-enviar-recibo">
                                     Enviar
                                 </button>
                                 <button type="button" class="btn btn-primary btn-modal-govco btn-contorno" data-bs-dismiss="modal">
@@ -317,7 +321,7 @@
                             <div class="modal-icon text-center">
                                 <span class="govco-icon govco-info-circle"></span>
                             </div>
-                            <h3 class="modal-title-govco mb-4 text-center">¿Está seguro de rechazar esta solicitud?</h3>
+                            <h2 class="modal-title-govco mb-4 text-center h3">¿Está seguro de rechazar esta solicitud?</h2>
                             <p class="modal-text-govco text-center">Por favor escriba el motivo del rechazo de la solicitud.</p>
                             <div class="row my-4">
                                 <textarea required class="aservice-comentarios-textarea" name="comentario"></textarea>
@@ -350,12 +354,12 @@
                     <div class="modal-content modal-content-govco">
                         <div class="modal-header modal-header-govco">
                             <a href="javascript:void(0)" role="button" data-bs-dismiss="modal" class="close-btn-modal"
-                                aria-label="Close" aria-expanded="false" onclick="closeModal('modal_enviar_cupl')">
+                                aria-label="Cerrar" aria-expanded="false" onclick="closeModal('modal_enviar_cupl')">
                                 <span class="modal-close-govco govco-times"></span>
                             </a>
                         </div>
                         <div class="modal-body modal-body-govco">
-                            <h3 class="modal-title-govco mb-4">Anexar CUPL</h3>
+                            <h2 class="modal-title-govco mb-4 h3">Anexar CUPL</h2>
                             <div class="row">
                                 <div class="col-lg-12">
                                     <div class="carga-archivo-govco actived-events-govco mb-4" id="container_file_cupl">
@@ -396,7 +400,11 @@
 
                         <div class="modal-footer-govco">
                             <div class="modal-buttons-govco d-flex justify-content-center">
-                                <button type="submit" disabled="disabled" class="btn btn-primary btn-modal-govco">
+                                <p class="modal-text-govco text-center w-100" id="ayuda-enviar-cupl">
+                                    Para habilitar el botón "Enviar" debe cargar un archivo válido.
+                                </p>
+                                <button type="submit" disabled="disabled" class="btn btn-primary btn-modal-govco"
+                                    aria-describedby="ayuda-enviar-cupl">
                                     Enviar
                                 </button>
                                 <button type="button" class="btn btn-primary btn-modal-govco btn-contorno" data-bs-dismiss="modal">

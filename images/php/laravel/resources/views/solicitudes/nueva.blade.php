@@ -103,7 +103,7 @@
                                                 <div class="entradas-de-texto-govco col-lg-12 px-2 mt-4">
                                                     <label for="nombres">Nombre completo*</label>
                                                     <div class="input-container actived-events-govco">
-                                                        <input typeData="name" required type="text" name="nombres" id="nombres" aria-invalid="{{ $errors->has('nombres') ? 'true' : 'false' }}" placeholder="Ejemplo: Pedro" aria-required="true" class="@error('nombres') error @enderror" value="{{ old('nombres') }}" aria-describedby="nombres-note" onkeyup="this.setAttribute('value', this.value);">
+                                                        <input typeData="name" required type="text" name="nombres" id="nombres" autocomplete="name" aria-invalid="{{ $errors->has('nombres') ? 'true' : 'false' }}" placeholder="Ejemplo: Pedro" aria-required="true" class="@error('nombres') error @enderror" value="{{ old('nombres') }}" aria-describedby="nombres-note" onkeyup="this.setAttribute('value', this.value);">
                                                         <span class="govco-svg govco-check-circle success" aria-label="Válido" aria-hidden="true"></span>
                                                         <span class="govco-svg govco-exclamation-circle error" aria-label="Inválido" aria-hidden="true"></span>
                                                     </div>
@@ -142,7 +142,7 @@
                                             <div class="entradas-de-texto-govco actived-events-govco col-lg-4 px-2 mt-4">
                                                 <label for="documento">Número de documento*</label>
                                                 <div class="input-container actived-events-govco">
-                                                    <input typeData="documento" data-tipo="tipo_documento_input" required type="text" name="identificacion" id="documento" aria-invalid="{{ $errors->has('documento') ? 'true' : 'false' }}" placeholder="Ejemplo: 13444555" aria-required="true" class="@error('documento') error @enderror" value="{{ old('documento') }}" onkeyup="this.setAttribute('value', this.value);" aria-describedby="documento-note">
+                                                    <input typeData="documento" data-tipo="tipo_documento_input" required type="text" name="identificacion" id="documento" autocomplete="off" aria-invalid="{{ $errors->has('documento') ? 'true' : 'false' }}" placeholder="Ejemplo: 13444555" aria-required="true" class="@error('documento') error @enderror" value="{{ old('documento') }}" onkeyup="this.setAttribute('value', this.value);" aria-describedby="documento-note">
                                                     <span class="govco-svg govco-check-circle success" aria-label="Válido" aria-hidden="true"></span>
                                                     <span class="govco-svg govco-exclamation-circle error" aria-label="Inválido" aria-hidden="true"></span>
                                                 </div>
@@ -156,7 +156,7 @@
                                                 <div class="entradas-de-texto-govco actived-events-govco col-lg-12 px-2 mt-4">
                                                     <label for="telefono">Teléfono*</label>
                                                     <div class="input-container actived-events-govco">
-                                                        <input typeData="phone" required aria-required="true" type="text" name="telefono" id="telefono" aria-invalid="{{ $errors->has('telefono') ? 'true' : 'false' }}" placeholder="Ejemplo: 3001231234" aria-required="true" class="@error('telefono') error @enderror" value="{{ old('telefono') }}" onkeyup="this.setAttribute('value', this.value);" aria-describedby="telefono-note">
+                                                        <input typeData="phone" required aria-required="true" type="text" name="telefono" id="telefono" autocomplete="tel" aria-invalid="{{ $errors->has('telefono') ? 'true' : 'false' }}" placeholder="Ejemplo: 3001231234" aria-required="true" class="@error('telefono') error @enderror" value="{{ old('telefono') }}" onkeyup="this.setAttribute('value', this.value);" aria-describedby="telefono-note">
                                                         <span class="govco-svg govco-check-circle success" aria-label="Válido" aria-hidden="true"></span>
                                                         <span class="govco-svg govco-exclamation-circle error" aria-label="Inválido" aria-hidden="true"></span>
                                                     </div>

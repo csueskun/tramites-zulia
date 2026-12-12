@@ -42,7 +42,7 @@
                         <span class="user-label"><strong>{{ Auth::user()->label() }}</strong></span>
                     </button>
                     <ul class="dropdown-menu dropdown-menu-end dropdown-menu-lg-start">
-                        <li class="user-label-xs"><h5 class="dropdown-header">{{ Auth::user()->label() }}</h5></li>
+                        <li class="user-label-xs"><h2 class="dropdown-header h5">{{ Auth::user()->label() }}</h2></li>
                         <li><button class="dropdown-item" type="button" onclick="location.href='/logout'"><span class="govco-door-closed"></span> Cerrar sesión</button></li>
                     </ul>
                 </div>
@@ -84,7 +84,7 @@
 
     <footer class="pie-pagina-govco">
         <div class="first-section">
-            <h3>Gobernación de Norte de Santander</h3>
+            <h2>Gobernación de Norte de Santander</h2>
             <div class="logo-container">
                 <a href="/"><span class="govco-logo-entidad"></span></a>
             </div>
@@ -195,10 +195,10 @@
         <div class="modal-dialog modal-dialog-centered">
             <div class="modal-content modal-content-govco">
                 <div class="modal-header">
-                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
                 </div>
                 <div class="modal-body">
-                    <h3 id="titulo-modal-rastreadores" class="modal-title-govco">Rastreadores utilizados</h3>
+                    <h2 id="titulo-modal-rastreadores" class="modal-title-govco h3">Rastreadores utilizados</h2>
                     <p class="mt-2 modal-text-govco mb-3">Este sitio web utiliza los siguientes rastreadores:</p>
                     <ul class="">
                         <li><p class="modal-text-govco mb-2">fonts.gstatic.com</p></li>

@@ -62,7 +62,7 @@
                             data-tramite-estampillas="{{ json_encode(array_values($tramite->estampillas->toArray())) }}"
                             data-tramite-requerimientos="{{ json_encode(array_values($tramite->requerimientos->toArray())) }}">
                             <div class="header-tarjeta-govco">
-                                <h2 class="h4">{{ $tramite->nombre }}</h2>
+                                <h2 class="h4 tramite-card-titulo">{{ $tramite->nombre }}</h2>
                             </div>
                             <hr>
                             <div class="body-tarjeta-govco">
@@ -93,11 +93,11 @@
                         <div class="modal-content modal-content-govco">
                             <div class="no-pt mt-2 modal-header modal-header-govco modal-header-alerts-govco">
                                 <div class="modal-header">
-                                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
                                 </div>
                             </div>
                             <div class="modal-body modal-body-govco fix">
-                                <h4 data-tramite-field="nombre" class="mb-4 modal-title-govco"></h4>
+                                <h2 data-tramite-field="nombre" class="mb-4 modal-title-govco h4"></h2>
                                 <p class="modal-text-govco" data-tramite-field="descripcion"></p>
                                 <div id="solo-zulia">
                                     <div style="margin: 0 !important;max-width: 100% !important;" class="toast container-toast-govco error show" id="fixedtoast" data-autohide="false" role="alert" aria-live="assertive" aria-atomic="true">
@@ -270,7 +270,7 @@
                       </div>
                       <h2 class="modal-title-govco confirmation-govco h3">
                         Tener en cuenta
-                      </h3>
+                      </h2>
                       <p class="modal-text-govco modal-text-center-govco">
                         Seleccione un trámite de la lista para continuar.
                         <br>
@@ -297,7 +297,7 @@
         <div class="modal-dialog modal-dialog-centered">
             <div class="modal-content modal-content-govco">
                 <div class="modal-header">
-                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
                 </div>
                 <div class="modal-body">
                     <h2 class="modal-title-govco mb-4 h3" id="infoModalLabel">Tener en cuenta</h2>

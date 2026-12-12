@@ -115,12 +115,12 @@
                 <div class="modal-content modal-content-govco">
                     <div class="modal-header modal-header-govco">
                         <a href="javascript:void(0)" role="button" data-bs-dismiss="modal" class="close-btn-modal"
-                            aria-label="Close" aria-expanded="false" onclick="closeModal('modal_ver_mas')">
+                            aria-label="Cerrar" aria-expanded="false" onclick="closeModal('modal_ver_mas')">
                             <span class="modal-close-govco govco-times"></span>
                         </a>
                     </div>
                     <div class="modal-body modal-body-govco">
-                        <h3 class="modal-title-govco mb-4">Detalle de la solicitud</h3>
+                        <h2 class="modal-title-govco mb-4 h3">Detalle de la solicitud</h2>
                         <div class="row">
                             <div class="col-lg-5">
                                 <span class="modal-text-govco"><strong>Radicado:</strong></span>
@@ -237,7 +237,7 @@
                             <div class="modal-icon text-center">
                                 <span class="govco-icon govco-info-circle"></span>
                             </div>
-                            <h3 class="modal-title-govco mb-4 text-center margin-auto">Validar Pago<br><br></h3>
+                            <h2 class="modal-title-govco mb-4 text-center margin-auto h3">Validar Pago<br><br></h2>
                             <p class="modal-text-govco text-center">¿Está seguro de validar el pago de esta solicitud?</p>
                         </div>
                         <div class="modal-footer-govco">

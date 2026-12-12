@@ -12,7 +12,7 @@
     <div class="new-user-content mt-2" data-content="natural">
         <div class="row justify-content-between">
             <div class="col-lg-8">
-                <h3 class="">Términos y condiciones</h3>
+                <h1 class="">Términos y condiciones</h1>
                 <div class="container-login-alerta-juridica-govco">
                     <div class="icon-informacion-login-govco"></div>
                 </div>
@@ -22,7 +22,7 @@
                     El Portal Único del Estado Colombiano (<strong>GOV.CO</strong>) tiene por objeto facilitar al público en general el acceso a la información de las entidades públicas del nivel nacional y territorial. El uso de este Portal y su contenido está sujeto a las condiciones de uso que más adelante se expondrán. Las personas, en adelante <strong>“Ciudadanos-Usuarios”</strong>, al acceder, navegar o usar este portal Web, reconocen que han leído, entendido y se obligan a cumplir con estos términos y cumplir con todas las leyes y reglamentos aplicables. Si el Ciudadano - Usuario no está de acuerdo con estos términos y condiciones de uso o con cualquier disposición de la Política de Privacidad, le sugerimos que se abstenga de acceder o navegar por este Portal.
                 </p>
 
-                <h5>1. Aceptación de términos:</h5>
+                <h2 class="h5">1. Aceptación de términos:</h2>
                 <p>
                     La prestación del servicio del Portal Único del Estado Colombiano (<strong>GOV.CO</strong>) es de carácter libre y gratuito para los usuarios y se rige por los términos y condiciones que se incluyen a continuación, los cuales se entienden como conocidos y aceptados por los Ciudadanos-Usuarios del sitio. El uso de los datos personales del usuario se encuentra sujeto a la <a href="https://www.mintic.gov.co/portal/604/w3-article-2627.html" target="_blank">Política de Protección de Datos personales</a> del Ministerio/Fondo de Tecnologías de la Información y las Comunicaciones.
                 </p>
@@ -33,7 +33,7 @@
                     La información contenida en este portal web es pública en los términos señalados en la Ley 1712 de 2014. Por tanto, toda la información que se publique puede ser accedida por cualquier persona que la requiera.
                 </p>
 
-                <h5>2. Derechos de propiedad intelectual:</h5>
+                <h2 class="h5">2. Derechos de propiedad intelectual:</h2>
                 <p>
                     El Ministerio/Fondo de Tecnologías de la Información y las Comunicaciones es titular de todos los derechos sobre el software del portal Web, así como de los derechos de propiedad industrial e intelectual referidos a los contenidos que en ella se incluyan. Además, se reserva todos los derechos de autor, incluidos los no mencionados en este documento.
                 </p>
@@ -44,7 +44,7 @@
                     Algunos de los materiales de este portal Web pueden estar protegidos por derechos de autor cuando así sea mencionado en el contenido. Por tanto, cualquier uso no autorizado, así como el incumplimiento de los términos, condiciones o avisos contenidos en ella, puede violar la normatividad nacional vigente al respecto.
                 </p>
 
-                <h5>3. Información y sitios Web de terceros:</h5>
+                <h2 class="h5">3. Información y sitios Web de terceros:</h2>
                 <p>
                     El Portal Único del Estado Colombiano (<strong>GOV.CO</strong>) puede contener enlaces o acceso a sitios Web y contenidos de otras personas o entidades, pero no se hace responsable de su contenido, no controla, refrenda ni garantiza el contenido incluido en dichos sitios. Tampoco se responsabiliza del funcionamiento o accesibilidad de las páginas Web vinculadas ni sugiere, invita o recomienda la visita a las mismas.
                 </p>
@@ -52,7 +52,7 @@
                     En consecuencia, los <strong>“Ciudadanos-Usuarios”</strong> aceptan que el Ministerio/Fondo de Tecnologías de la Información y las Comunicaciones no es responsable de ningún contenido, enlace asociado, recurso o servicio asociado al sitio de un tercero, ni será responsable de ninguna pérdida o daño de cualquier tipo que se derive del uso que se realice de los contenidos de terceros.
                 </p>
 
-                <h5>Aviso Legal:</h5>
+                <h2 class="h5">Aviso Legal:</h2>
                 <ol>
                     <li>El Ministerio/Fondo de Tecnologías de la Información y las Comunicaciones se reserva el derecho de modificar, complementar o suspender total o parcialmente la aplicación y el contenido que se genere por el uso de la aplicación.</li>
                     <li>El Ministerio/Fondo de Tecnologías de la Información y las Comunicaciones se reserva el derecho de cambiar los términos y condiciones de Uso en cualquier momento, con vigencia inmediata a partir del momento que se actualiza la aplicación.</li>

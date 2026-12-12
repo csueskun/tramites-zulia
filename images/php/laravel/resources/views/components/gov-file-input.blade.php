@@ -17,7 +17,11 @@
             </span>
         </div>
         <div class="load-button-carga-archivo-govco" style="padding: 10px;">
-            <button id="file_{{ $name }}_load" class="button-loader-carga-archivo-govco" disabled>
+            <p class="text-validation-carga-archivo-govco mt-0" id="ayuda_file_{{ $name }}">
+                Seleccione un archivo para habilitar el botón "Cargar archivo".
+            </p>
+            <button id="file_{{ $name }}_load" class="button-loader-carga-archivo-govco" disabled
+                aria-describedby="ayuda_file_{{ $name }}">
                 Cargar archivo
             </button>
             <div class="load-carga-archivo-govco">

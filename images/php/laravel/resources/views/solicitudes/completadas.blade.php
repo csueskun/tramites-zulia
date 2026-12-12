@@ -135,12 +135,12 @@
                 <div class="modal-content modal-content-govco">
                     <div class="modal-header modal-header-govco">
                         <a href="javascript:void(0)" role="button" data-bs-dismiss="modal" class="close-btn-modal"
-                            aria-label="Close" aria-expanded="false" onclick="closeModal('modal_ver_mas')">
+                            aria-label="Cerrar" aria-expanded="false" onclick="closeModal('modal_ver_mas')">
                             <span class="modal-close-govco govco-times"></span>
                         </a>
                     </div>
                     <div class="modal-body modal-body-govco">
-                        <h3 class="modal-title-govco mb-4">Detalle de la solicitud</h3>
+                        <h2 class="modal-title-govco mb-4 h3">Detalle de la solicitud</h2>
                         <div class="row">
                             <div class="col-lg-5">
                                 <span class="modal-text-govco"><strong>Radicado:</strong></span>
@@ -237,12 +237,12 @@
                     <div class="modal-content modal-content-govco">
                         <div class="modal-header modal-header-govco">
                             <a href="javascript:void(0)" role="button" data-bs-dismiss="modal" class="close-btn-modal"
-                                aria-label="Close" aria-expanded="false" onclick="closeModal('modal_enviar_certificado')">
+                                aria-label="Cerrar" aria-expanded="false" onclick="closeModal('modal_enviar_certificado')">
                                 <span class="modal-close-govco govco-times"></span>
                             </a>
                         </div>
                         <div class="modal-body modal-body-govco">
-                            <h3 class="modal-title-govco mb-4">Enviar Certificado</h3>
+                            <h2 class="modal-title-govco mb-4 h3">Enviar Certificado</h2>
                             <div class="row">
                                 <div class="col-lg-12">
                                     <div class="carga-archivo-govco actived-events-govco mb-4" id="container_file_certificado">
@@ -283,7 +283,11 @@
 
                         <div class="modal-footer-govco">
                             <div class="modal-buttons-govco d-flex justify-content-center">
-                                <button type="submit" disabled="disabled" class="btn btn-primary btn-modal-govco">
+                                <p class="modal-text-govco text-center w-100" id="ayuda-enviar-certificado">
+                                    Para habilitar el botón "Enviar" debe cargar un archivo válido.
+                                </p>
+                                <button type="submit" disabled="disabled" class="btn btn-primary btn-modal-govco"
+                                    aria-describedby="ayuda-enviar-certificado">
                                     Enviar
                                 </button>
                                 <button type="button" class="btn btn-primary btn-modal-govco btn-contorno" data-bs-dismiss="modal">

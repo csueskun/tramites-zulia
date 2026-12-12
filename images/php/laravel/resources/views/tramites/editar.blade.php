@@ -63,7 +63,7 @@
                             style="width: 165px; height: 42px;">Guardar</button>
                     </div>
                 </form>
-                <h4 class="mt-4 ">Estampillas</h4>
+                <h2 class="mt-4 h4">Estampillas</h2>
                 <div class="container-tabla">
                     <table class="table table-general fix tabla-govco actived-events-govco min" aria-describedby="tableDescCursorRows">
                         <thead class="encabezado-tabla">
@@ -96,7 +96,7 @@
                         </tbody>
                     </table>
                 </div>
-                <h4 class="mt-4 ">Costos</h4>
+                <h2 class="mt-4 h4">Costos</h2>
                 <div class="container-tabla">
                     <table class="table table-general fix tabla-govco actived-events-govco min" aria-describedby="tableDescCursorRows">
                         <thead class="encabezado-tabla">
@@ -147,12 +147,12 @@
                     <div class="modal-content modal-content-govco">
                         <div class="modal-header modal-header-govco">
                             <a href="javascript:void(0)" role="button" data-bs-dismiss="modal" class="close-btn-modal"
-                                aria-label="Close" aria-expanded="false" onclick="closeModal('modal_editar_precio')">
+                                aria-label="Cerrar" aria-expanded="false" onclick="closeModal('modal_editar_precio')">
                                 <span class="modal-close-govco govco-times"></span>
                             </a>
                         </div>
                         <div class="modal-body modal-body-govco">
-                            <h3 class="modal-title-govco mb-4" data-content></h3>
+                            <h2 class="modal-title-govco mb-4 h3" data-content></h2>
                             <form method="post" action="" id="update-form">
                                 @csrf
                                 @method('patch')

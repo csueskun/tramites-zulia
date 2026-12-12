@@ -756,6 +756,13 @@ table.table-general.fix.tabla-govco.actived-events-govco.min tbody td {
     font-family: 'Nunito_Sans-Bold';
     margin-bottom: 1.875rem;
 }
+/* El título del pie es un h2 (jerarquía de encabezados, CC8) con el mismo aspecto que antes. */
+.pie-pagina-govco h2 {
+    color: var(--govcolor-cobalt);
+    font-size: 22px;
+    font-family: 'Nunito_Sans-Bold';
+    margin-bottom: 1.875rem;
+}
 .attached-file-carga-archivo-govco>.trash-alt-1-carga-archivo-govco{
     width: 20px;
     height: 20px;

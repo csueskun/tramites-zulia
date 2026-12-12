@@ -66,12 +66,12 @@
                 <div class="modal-content modal-content-govco">
                     <div class="modal-header modal-header-govco">
                         <a href="javascript:void(0)" role="button" data-bs-dismiss="modal" class="close-btn-modal"
-                            aria-label="Close" aria-expanded="false" onclick="closeModal('modal_detalles')">
+                            aria-label="Cerrar" aria-expanded="false" onclick="closeModal('modal_detalles')">
                             <span class="modal-close-govco govco-times"></span>
                         </a>
                     </div>
                     <div class="modal-body modal-body-govco">
-                        <h3 class="modal-title-govco mb-4" data-content></h3>
+                        <h2 class="modal-title-govco mb-4 h3" data-content></h2>
                         <p class="modal-text-govco" data-content></p>
                         <div class="mt-4" data-content></div>
                         <div class="mt-4" data-content></div>

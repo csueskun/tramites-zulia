@@ -27,7 +27,7 @@
                         <div class="entradas-de-texto-govco col-lg-12 px-2 pb-0">
                             <label for="password">Nueva contraseña</label>
                             <div class="container-input-texto-govco">
-                                <input data-confirm-input="password_confirmation" typeData="mypassword" type="password" required name="password" id="password" placeholder="Ejemplo: ********" aria-required="true" maxlength="20" class="@error('password') error @enderror">
+                                <input data-confirm-input="password_confirmation" typeData="mypassword" type="password" required name="password" id="password" autocomplete="new-password" placeholder="Ejemplo: ********" aria-required="true" maxlength="20" class="@error('password') error @enderror">
                                 <div class="icon-entradas-de-texto-govco success-icon-entradas-de-texto-govco" aria-label="success" aria-hidden="true"></div>
                                 <div class="icon-entradas-de-texto-govco error-icon-entradas-de-texto-govco" aria-label="error" aria-hidden="true"></div>
                             </div>
@@ -37,7 +37,7 @@
                         <div class="entradas-de-texto-govco col-lg-12 px-2">
                             <label for="password_confirmation">Por favor confirme su nueva contraseña</label>
                             <div class="container-input-texto-govco">
-                                <input typeData="confirm" data-password-input="password" type="password" required name="password_confirmation" id="password_confirmation" placeholder="Ejemplo: ********" aria-required="true" maxlength="20" class="@error('password') error @enderror">
+                                <input typeData="confirm" data-password-input="password" type="password" required name="password_confirmation" id="password_confirmation" autocomplete="new-password" placeholder="Ejemplo: ********" aria-required="true" maxlength="20" class="@error('password') error @enderror">
                                 <div class="icon-entradas-de-texto-govco success-icon-entradas-de-texto-govco" aria-label="success" aria-hidden="true"></div>
                                 <div class="icon-entradas-de-texto-govco error-icon-entradas-de-texto-govco" aria-label="error" aria-hidden="true"></div>
                             </div>

@@ -104,7 +104,7 @@
                 <div class="modal-content modal-content-govco">
                     <div class="modal-header modal-header-govco modal-header-alerts-govco">
                         <button type="button" disabled class="btn-close btn-close-white" data-bs-dismiss="modal"
-                            aria-label="Close"></button>
+                            aria-label="Cerrar"></button>
                     </div>
                     <div class="modal-body modal-body-govco" style="margin: 12px 40px !important">
                         <div class="row">

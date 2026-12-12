@@ -17,7 +17,7 @@
                 <div class="col p-2">
                     <a class="module-tarjeta-govco fix h-100" href="/solicitudes/pendientes" title="Ver solicitudes pendientes">
                         <div class="header-tarjeta-govco">
-                            <h2 class="h5">Ver solicitudes pendientes</h2>
+                            <h2 class="tramite-card-titulo admin-card-titulo">Ver solicitudes pendientes</h2>
                         </div>
                         <hr>
                         <div class="body-tarjeta-govco">
@@ -28,7 +28,7 @@
                 <div class="col p-2">
                     <a class="module-tarjeta-govco fix h-100" href="/solicitudes/aceptadas" title="Enviar recibo de pago">
                         <div class="header-tarjeta-govco">
-                            <h2 class="h5">Enviar recibo de pago</h2>
+                            <h2 class="tramite-card-titulo admin-card-titulo">Enviar recibo de pago</h2>
                         </div>
                         <hr>
                         <div class="body-tarjeta-govco">
@@ -39,7 +39,7 @@
                 <div class="col p-2">
                     <a class="module-tarjeta-govco fix h-100" href="/solicitudes/pagadas" title="Ver recibo de pago">
                         <div class="header-tarjeta-govco">
-                            <h2 class="h5">Ver recibo de pago</h2>
+                            <h2 class="tramite-card-titulo admin-card-titulo">Ver recibo de pago</h2>
                         </div>
                         <hr>
                         <div class="body-tarjeta-govco">
@@ -51,7 +51,7 @@
                 <div class="col p-2">
                     <a class="module-tarjeta-govco fix h-100" href="/solicitudes/completas" title="Enviar certificados">
                         <div class="header-tarjeta-govco">
-                            <h2 class="h5">Ver solicitudes completadas</h2>
+                            <h2 class="tramite-card-titulo admin-card-titulo">Ver solicitudes completadas</h2>
                         </div>
                         <hr>
                         <div class="body-tarjeta-govco">
@@ -63,7 +63,7 @@
                 <div class="col p-2">
                     <a class="module-tarjeta-govco fix h-100" href="/solicitudes/rechazadas" title="Ver solicitudes rechazadas">
                         <div class="header-tarjeta-govco">
-                            <h2 class="h5">Ver solicitudes rechazadas</h2>
+                            <h2 class="tramite-card-titulo admin-card-titulo">Ver solicitudes rechazadas</h2>
                         </div>
                         <hr>
                         <div class="body-tarjeta-govco">
@@ -74,7 +74,7 @@
                 <div class="col p-2">
                     <a class="module-tarjeta-govco fix h-100" href="/tramites/" title="Actualizar trámites">
                         <div class="header-tarjeta-govco">
-                            <h2 class="h5">Administrar trámites</h2>
+                            <h2 class="tramite-card-titulo admin-card-titulo">Administrar trámites</h2>
                         </div>
                         <hr>
                         <div class="body-tarjeta-govco">
@@ -85,7 +85,7 @@
                 <div class="col p-2">
                     <a class="module-tarjeta-govco fix h-100" href="{{ route('reports.users-summary') }}" title="Descargar reporte de usuarios">
                         <div class="header-tarjeta-govco">
-                            <h2 class="h5">Reporte de usuarios</h2>
+                            <h2 class="tramite-card-titulo admin-card-titulo">Reporte de usuarios</h2>
                         </div>
                         <hr>
                         <div class="body-tarjeta-govco">

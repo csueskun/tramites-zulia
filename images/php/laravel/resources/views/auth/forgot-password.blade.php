@@ -35,7 +35,7 @@
                         <div class="entradas-de-texto-govco col-lg-12 px-2">
                             <label for="email">Por favor escriba su correo electrónico para recibir un enlace de restablecimiento de contraseña:</label>
                             <div class="container-input-texto-govco">
-                                <input required type="email" name="email" id="email" aria-required="true" class="@error('email') error @enderror" value="{{ old('email') }}">
+                                <input required type="email" name="email" id="email" autocomplete="email" aria-required="true" class="@error('email') error @enderror" value="{{ old('email') }}">
                                 <div class="icon-entradas-de-texto-govco success-icon-entradas-de-texto-govco" aria-label="success" aria-hidden="true"></div>
                                 <div class="icon-entradas-de-texto-govco error-icon-entradas-de-texto-govco" aria-label="error" aria-hidden="true"></div>
                             </div>

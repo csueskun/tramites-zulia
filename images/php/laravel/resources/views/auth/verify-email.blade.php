@@ -70,7 +70,7 @@
                         <p>Si desea recibir el código de verificación en otra dirección de correo electrónico, por favor ingréselo a continuación:</p>
                         <label for="email_alternativo">Correo alternativo *</label>
                         <div class="container-input-texto-govco">
-                            <input required type="email" name="email_alternativo" id="email_alternativo" aria-required="true" class="@error('email_alternativo') error @enderror" value="{{ old('email_alternativo') }}">
+                            <input required type="email" name="email_alternativo" id="email_alternativo" autocomplete="email" aria-required="true" class="@error('email_alternativo') error @enderror" value="{{ old('email_alternativo') }}">
                             <div class="icon-entradas-de-texto-govco success-icon-entradas-de-texto-govco" aria-label="success" aria-hidden="true"></div>
                             <div class="icon-entradas-de-texto-govco error-icon-entradas-de-texto-govco" aria-label="error" aria-hidden="true"></div>
                         </div>

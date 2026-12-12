@@ -26,7 +26,7 @@
                         <div class="entradas-de-texto-govco mt-4">
                             <label id="valor-login" for="email">Correo electrónico*</label>
                             <div class="input-container actived-events-govco">
-                                <input required type="mail" name="email" id="email" aria-invalid="{{ $errors->has('email') ? 'true' : 'false' }}" placeholder="Ejemplo: correo@email.com" typedata="mail" aria-required="true" class="@error('email') error @enderror" value="{{ old('email') }}" onkeyup="this.setAttribute('value', this.value);" aria-describedby="email-note">
+                                <input required type="mail" name="email" id="email" autocomplete="email" aria-invalid="{{ $errors->has('email') ? 'true' : 'false' }}" placeholder="Ejemplo: correo@email.com" typedata="mail" aria-required="true" class="@error('email') error @enderror" value="{{ old('email') }}" onkeyup="this.setAttribute('value', this.value);" aria-describedby="email-note">
                                 <span class="govco-svg govco-check-circle success" aria-label="Válido" aria-hidden="true"></span>
                                 <span class="govco-svg govco-exclamation-circle error" aria-label="Inválido" aria-hidden="true"></span>
                             </div>
@@ -37,7 +37,7 @@
                         <div class="entradas-de-texto-govco mt-4">
                             <label id="valor-login" for="password">Contraseña*</label>
                             <div class="input-container actived-events-govco">
-                                <input type="password" name="password" id="password" aria-describedby="password-note" aria-required="true" aria-invalid="{{ $errors->has('password') ? 'true' : 'false' }}" placeholder="******" minlength="4" typedata="password" value="" onkeyup="this.setAttribute('value', this.value);" class="@error('password') error @enderror">
+                                <input type="password" name="password" id="password" autocomplete="current-password" aria-describedby="password-note" aria-required="true" aria-invalid="{{ $errors->has('password') ? 'true' : 'false' }}" placeholder="******" minlength="4" typedata="password" value="" onkeyup="this.setAttribute('value', this.value);" class="@error('password') error @enderror">
                                 <button id="togglePassword" type="button" class="govco-icon govco-eye-slash" aria-label="Mostrar contraseña"></button>
                                 <span class="govco-svg govco-check-circle success" aria-label="Válido" aria-hidden="true"></span>      
                                 <span class="govco-svg govco-exclamation-circle error" aria-label="Inválido" aria-hidden="true"></span>
@@ -102,15 +102,15 @@
                 <div class="modal-content modal-content-govco">
                     <div class="modal-header modal-header-govco modal-header-alerts-govco">
                         <button type="button" disabled class="btn-close btn-close-white" data-bs-dismiss="modal"
-                            aria-label="Close"></button>
+                            aria-label="Cerrar"></button>
                     </div>
                     <div class="modal-body modal-body-govco center-elements-govco">
                         <div class="modal-icon">
                             <span class="modal-icon-govco modal-warning-icon"></span>
                         </div>
-                        <h3 class="modal-title-govco warning-govco">
+                        <h2 class="modal-title-govco warning-govco h3">
                             Atención
-                        </h3>
+                        </h2>
                         <p class="modal-text-govco modal-text-center-govco">
                             El proceso de restablecer contraseña se lleva a cabo por medio de correo 
                             electrónico. Por favor enviar la solicitud al siguiente email: 
@@ -138,12 +138,12 @@
                 <div class="modal-content modal-content-govco">
                     <div class="modal-header modal-header-govco modal-header-alerts-govco">
                         <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"
-                            aria-label="Close"></button>
+                            aria-label="Cerrar"></button>
                     </div>
                     <div class="modal-body modal-body-govco center-elements-govco">
-                        <h3 class="modal-title-govco warning-govco">
+                        <h2 class="modal-title-govco warning-govco h3">
                             Crear cuenta de usuario
-                        </h3>
+                        </h2>
                         <div class="embed-responsive embed-responsive-16by9">
                             <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/Ckj5Sv2n2UU?si=6RFeff0yNLee9XnG" 
                                 allowfullscreen></iframe>
