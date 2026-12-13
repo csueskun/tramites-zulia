@@ -23,7 +23,7 @@
                             <div class="entradas-de-texto-govco col-lg-12 px-2 mb-2">
                                 <label for="nombre">Nombres*</label>
                                 <div class="container-input-texto-govco">
-                                    <input typeData="onlyText" type="text" required name="nombre" id="nombre"
+                                    <input typeData="onlyText" type="text" required name="nombre" id="nombre" autocomplete="name"
                                         aria-required="true" class="@error('nombre') error @enderror"
                                         value="{{ old('nombre') ?? $tramite->nombre }}">
                                     <div class="icon-entradas-de-texto-govco success-icon-entradas-de-texto-govco" aria-hidden="true"></div>

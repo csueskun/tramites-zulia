@@ -145,7 +145,7 @@
             </div>
             <div class="end-links-container">
                 <a target="_blank" href="https://www.nortedesantander.gov.co/#/pagina/politicas-de-privacidad-y-terminos-de-uso" class="btn-govco link-btn-govco" aria-label="Políticas de privacidad y términos de uso">Políticas</a>
-                <a target="_blank" href="https://www.nortedesantander.gov.co/#/mapa-del-sitio" class="btn-govco link-btn-govco" aria-label="Mapa del sitio">Mapa del sitio</a>
+                <a href="{{ route('mapa-del-sitio') }}" class="btn-govco link-btn-govco" aria-label="Mapa del sitio">Mapa del sitio</a>
                 <a target="_blank" href="https://www.nortedesantander.gov.co/#/pagina/terminos-y-condiciones-de-uso" class="btn-govco link-btn-govco" aria-label="Términos y condiciones de uso">Términos y condiciones</a>
             </div>
         </div>

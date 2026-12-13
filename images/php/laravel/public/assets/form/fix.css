@@ -655,6 +655,9 @@ table.table-general.fix.tabla-govco.actived-events-govco.min tbody td {
     fill: var(--govcolor-cobalt) !important;
     stroke: var(--govcolor-cobalt) !important;
 }
+.btn-close:hover, .btn-close:focus, .btn-close:active{
+    outline: auto;
+}
 .alert.alerta-govco.notificacion-info-govco.no-max-height {
     max-height: none !important;
 }

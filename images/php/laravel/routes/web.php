@@ -10,6 +10,7 @@ use App\Http\Controllers\PasswordResetController;
 use App\Http\Controllers\TramiteController;
 use App\Http\Controllers\TramiteItemController;
 use App\Http\Controllers\Reports\ReportController;
+use App\Http\Controllers\SitemapController;
 
 use App\Http\Middleware\IsAdmin;
 use App\Http\Middleware\CheckRole;
@@ -23,6 +24,9 @@ Route::get('/test-scheme', function () {
 
 Route::view('/usuarios/nuevo', 'auth.new-user');
 Route::view('/terminos-condiciones', 'util.terminos-condiciones');
+Route::view('/mapa-del-sitio', 'util.mapa-del-sitio')->name('mapa-del-sitio');
+Route::get('/sitemap.xml', [SitemapController::class, 'sitemap'])->name('sitemap');
+Route::get('/robots.txt', [SitemapController::class, 'robots'])->name('robots');
 Route::view('/util/icons', 'util.icons');
 Route::post('/usuarios/nuevo', [UserController::class, 'createUser']);
 Route::get('/usuarios/verificar', [UserController::class, 'viewVerifyEmail']);
