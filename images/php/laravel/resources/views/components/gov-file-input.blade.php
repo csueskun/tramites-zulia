@@ -1,15 +1,14 @@
 <div class="carga-archivo-govco actived-events-govco mb-4" id="container_file_{{ $name }}">
-    <label for="{{ $name }}">{{ $descripcion }} {{ $required ? '*' : '' }}</label><br>
     <div class="loader-carga-archivo-govco">
         <div class="all-input-carga-archivo-govco">
             <input {{ $required ? 'required' : '' }} type="file" name="file_{{ $name }}" id="file_{{ $name }}"
                 class="input-carga-archivo-govco active" data-error="0" data-action="{{ $name }}FileUpload"
                 data-action-delete="{{ $name }}DeleteFile"/>
             <!-- <label for="{{ $name }}" class="label-carga-archivo-govco">&nbsp;</label> -->
-            <label for="{{ $name }}" class="container-input-carga-archivo-govco">
+            <label for="file_{{ $name }}" class="container-input-carga-archivo-govco">
                 <span class="button-file-carga-archivo-govco">Seleccionar
                     archivo</span>
-                <span class="file-name-carga-archivo-govco">Sin archivo
+                <span class="file-name-carga-archivo-govco" style="color:black">Sin archivo
                     seleccionado</span>
             </label>
             <span class="text-validation-carga-archivo-govco mt-0">
@@ -17,9 +16,9 @@
             </span>
         </div>
         <div class="load-button-carga-archivo-govco" style="padding: 10px;">
-            <p class="text-validation-carga-archivo-govco mt-0" id="ayuda_file_{{ $name }}">
+            <!-- <p class="text-validation-carga-archivo-govco mt-0" id="ayuda_file_{{ $name }}">
                 Seleccione un archivo para habilitar el botón "Cargar archivo".
-            </p>
+            </p> -->
             <button id="file_{{ $name }}_load" class="button-loader-carga-archivo-govco" disabled
                 aria-describedby="ayuda_file_{{ $name }}">
                 Cargar archivo

@@ -1,6 +1,6 @@
 @extends('components.layout')
 
-@section('title', 'Nueva Solicitud')
+@section('title', 'Nueva Solicitud de ' . $tramite->nombre)
 
 @push('styles')
     <link rel="stylesheet" href="{{ asset('assets/general/linea-avance2.css') }}">
@@ -224,7 +224,7 @@
                                                         <input id="habeas_data" name="habeas_data" type="checkbox" typeData="checkbox" data-error-msg="Debe autorizar el tratamiento de sus datos personales">
                                                     </td>
                                                     <td>
-                                                        <label for="habeas_data">Autorizo el tratamiento de mis datos personales de acuerdo con la <a class="link-tipografia-govco" href="https://www.nortedesantander.gov.co/#/pagina/politicas-de-privacidad-y-terminos-de-uso" target="_blank">política de privacidad y protección de datos*</a></label>
+                                                        <label for="habeas_data">Autorizo el tratamiento de mis datos personales de acuerdo con la <a class="link-tipografia-govco" href="https://www.nortedesantander.gov.co/#/pagina/politicas-de-privacidad-y-terminos-de-uso" target="_blank">política de privacidad y protección de datos.</a>*</label>
                                                     </td>
                                                 </tr>
                                             </table>
@@ -240,7 +240,7 @@
                                                         <input id="terms_conditions" name="terms_conditions" type="checkbox" typeData="checkbox" data-error-msg="Debe aceptar los términos y condiciones">
                                                     </td>
                                                     <td>
-                                                        <label for="terms_conditions">Acepto los <a class="link-tipografia-govco" href="https://www.nortedesantander.gov.co/#/pagina/terminos-y-condiciones-de-uso" target="_blank">términos y condiciones</a> de uso del portal.</label>
+                                                        <label for="terms_conditions">Acepto los <a class="link-tipografia-govco" href="https://www.nortedesantander.gov.co/#/pagina/terminos-y-condiciones-de-uso" target="_blank">términos y condiciones</a> de uso del portal.*</label>
                                                     </td>
                                                 </tr>
                                             </table>
@@ -250,7 +250,7 @@
 
                                     <div class="col-lg-6 mb-4">
                                         <div class="captcha-container entradas-de-texto-govco">
-                                            <label for="captcha">Código de seguridad*</label>
+                                            <label for="captcha">Código de seguridad.*</label>
                                             <div class="captcha-image mb-2 d-flex align-items-center">
                                                 <span id="captcha-img">{!! captcha_img('flat', ['alt' => 'Código de seguridad']) !!}</span>
                                                 <button type="button" class="btn-govco outline-btn-govco btn-sm ms-2" onclick="refreshCaptcha()" style="width: auto; height: auto; padding: 5px 10px;">
