@@ -60,12 +60,12 @@
                     <div 
                         class="pagination-govco" 
                         id="paginationExample" 
-                        total="{{$solicitudes->lastPage()}}" 
-                        filterby="{{request('filter_by') ?? ''}}" 
-                        search="{{request('search') ?? ''}}"
-                        perpage="{{$solicitudes->perPage()}}" 
-                        route="/user/solicitudes" 
-                        initialpage="{{$solicitudes->currentPage()}}">
+                        data-total="{{$solicitudes->lastPage()}}" 
+                        data-filterby="{{request('filter_by') ?? ''}}" 
+                        data-search="{{request('search') ?? ''}}"
+                        data-perpage="{{$solicitudes->perPage()}}" 
+                        data-route="/user/solicitudes" 
+                        data-initialpage="{{$solicitudes->currentPage()}}">
                         <ul id="lista-paginador"></ul>
                     </div>
                 </nav>
@@ -81,7 +81,7 @@
 
 @endsection
 @push('scripts')
-<script src="{{ asset('assets/paginacion/paginacion.js') }}"></script>
+<script src="{{ asset_versioned('assets/paginacion/paginacion.js') }}"></script>
 <script>
     document.addEventListener('DOMContentLoaded', function() {
 

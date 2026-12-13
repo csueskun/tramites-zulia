@@ -59,7 +59,7 @@
             </div>
             <div class="pagination-container-govco">
                 <nav class="nav-pagination-govco" aria-label="paginador de ejemplo">
-                    <div class="pagination-govco" id="paginationExample" total="{{$users->lastPage()}}" initialpage="{{$users->currentPage()}}">
+                    <div class="pagination-govco" id="paginationExample" data-total="{{$users->lastPage()}}" data-initialpage="{{$users->currentPage()}}">
                         <ul id="lista-paginador"></ul>
                     </div>
                 </nav>
@@ -115,7 +115,7 @@
 
 @endsection
 @push('scripts')
-<script src="{{ asset('assets/paginacion/paginacion.js') }}"></script>
+<script src="{{ asset_versioned('assets/paginacion/paginacion.js') }}"></script>
 <script>
     document.addEventListener('DOMContentLoaded', function () {
         document.getElementById('eliminar-modal').addEventListener('show.bs.modal', function(event) {

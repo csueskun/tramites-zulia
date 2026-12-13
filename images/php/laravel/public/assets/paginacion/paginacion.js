@@ -1,10 +1,11 @@
 const divData = document.getElementById("paginationExample");
-const totalPages = divData.getAttribute("total");
-let initialActive = Number(divData.getAttribute("initialpage"));
-const filterBy = divData.getAttribute("filterby");
-const search = divData.getAttribute("search");
-const perPage = divData.getAttribute("perpage");
-const route = divData.getAttribute("route");
+// Los atributos del contenedor son data-* (atributos HTML válidos).
+const totalPages = divData.getAttribute("data-total");
+let initialActive = Number(divData.getAttribute("data-initialpage"));
+const filterBy = divData.getAttribute("data-filterby");
+const search = divData.getAttribute("data-search");
+const perPage = divData.getAttribute("data-perpage");
+const route = divData.getAttribute("data-route");
 document.getElementById("lista-paginador").innerHTML = dibujarElementos(totalPages, initialActive, filterBy, search, perPage);
 
 function dibujarElementos(pages, page) {

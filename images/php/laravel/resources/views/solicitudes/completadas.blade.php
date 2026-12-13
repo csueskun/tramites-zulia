@@ -108,12 +108,12 @@
                     <div 
                         class="pagination-govco" 
                         id="paginationExample" 
-                        total="{{$solicitudes->lastPage()}}" 
-                        filterby="{{request('filter_by') ?? ''}}" 
-                        search="{{request('search') ?? ''}}"
-                        perpage="{{$solicitudes->perPage()}}" 
-                        route="/solicitudes/completas" 
-                        initialpage="{{$solicitudes->currentPage()}}">
+                        data-total="{{$solicitudes->lastPage()}}" 
+                        data-filterby="{{request('filter_by') ?? ''}}" 
+                        data-search="{{request('search') ?? ''}}"
+                        data-perpage="{{$solicitudes->perPage()}}" 
+                        data-route="/solicitudes/completas" 
+                        data-initialpage="{{$solicitudes->currentPage()}}">
                         <ul id="lista-paginador"></ul>
                     </div>
                 </nav>
@@ -305,7 +305,7 @@
 
 @endsection
 @push('scripts')
-<script src="{{ asset('assets/paginacion/paginacion.js') }}"></script>
+<script src="{{ asset_versioned('assets/paginacion/paginacion.js') }}"></script>
 <script src="{{ asset('assets/form/carga-de-archivo.js') }}"></script>
 <script>
     var verMas = document.getElementById('ver-mas');
