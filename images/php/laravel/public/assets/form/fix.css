@@ -1018,3 +1018,94 @@ h2.h5, h2.h4{
     text-align: center;
     width: auto;
 }
+
+/* ============================================================
+   CC4 — Reflow (lote 12)
+   ============================================================ */
+
+/* Los modales usan márgenes horizontales fijos (cabecera 3.5rem, cuerpo
+   3.5rem, pie 4.688rem) que solo se reducen a partir de 576px. Al ampliar
+   la página al 300 % el viewport queda por debajo de ese ancho y se aplican
+   los valores base: entre 112px y 150px de margen por lado, que se comen
+   más de la mitad de la pantalla. Con viewports estrechos el modal usa
+   todo el ancho disponible. */
+@media (max-width: 575.98px) {
+    .modal-dialog,
+    .modal-dialog-govco {
+        width: 100%;
+        max-width: 100% !important;
+        margin: 0;
+    }
+
+    .modal-header-govco {
+        padding: 1.5rem 1rem 0 1rem !important;
+    }
+
+    .modal-body-govco,
+    .modal-body-govco.fix {
+        margin: 0 1rem auto 1rem !important;
+    }
+
+    .modal-footer-govco {
+        margin: 0 1rem auto 1rem;
+        padding-bottom: 1.5rem !important;
+    }
+}
+
+/* Las tablas anchas deben desplazarse dentro de su contenedor y no empujar
+   la página. La regla original ponía overflow y max-height sobre el <table>,
+   pero overflow no se aplica a las cajas de tabla, así que el navegador la
+   ignoraba y la tabla se desbordaba hacia la página. El contenedor real es
+   .container-tabla, que es un bloque: ahí sí funcionan overflow y max-height.
+   Con max-height la caja tiene altura propia, así que el thead (position:
+   sticky) queda fijo arriba mientras el contenido se desplaza, y con
+   overflow-x la tabla ancha se desplaza de lado a lado dentro de la caja. */
+.container-tabla {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    overflow: auto;
+    max-height: 25.188rem;
+    scrollbar-width: thin;
+    scrollbar-color: var(--govcolor-cobalt) var(--govcolor-solitude);
+    /* El ancho del contenedor no depende de su contenido: así la columna
+       que lo contiene puede encogerse y la tabla desborda el contenedor en
+       lugar de ensanchar la página. */
+    contain: inline-size;
+}
+
+.container-tabla > table {
+    width: 100%;
+}
+
+.container-tabla::-webkit-scrollbar {
+    width: 0.5rem;
+    height: 0.5rem;
+    background-color: var(--govcolor-solitude);
+    border-radius: 0.75rem;
+}
+
+.container-tabla::-webkit-scrollbar-thumb {
+    border-radius: 0.75rem;
+    background-color: var(--govcolor-cobalt);
+    border: 0.125rem solid var(--govcolor-solitude);
+}
+
+/* La columna de Bootstrap que contiene la tabla es un flex item, y su ancho
+   mínimo automático es el tamaño min-content: se negaba a encogerse por
+   debajo del ancho de la tabla. Con la columna ancha, .container-tabla
+   medía lo mismo que la tabla, nunca desbordaba y por eso no aparecía la
+   barra de desplazamiento horizontal. min-width: 0 deja que la columna
+   encoja y la tabla desborde el contenedor, que ya tiene overflow: auto. */
+.admin-home > .row > .col-lg-9,
+.admin-home > .row > .col-lg-8 {
+    min-width: 0;
+}
+
+/* Las tablas que están dentro de un modal se desplazan dentro del cuerpo
+   del modal, para que el modal no se salga de la pantalla. Al convertir el
+   cuerpo en contenedor de desplazamiento, el encabezado y el pie del modal
+   quedan fijos y solo se desplaza el contenido. */
+.modal-body-govco {
+    overflow-x: auto;
+}

@@ -93,7 +93,7 @@
                         </p>
                     </div>
                     <div class="container-button" id="comentarios2-button" style="display: none;">
-                        <button type="button" id="comentarios2-button-item" disabled="true"
+                        <button type="button" id="comentarios2-button-item" disabled="disabled"
                             class="btn btn-primary btn-service-govco btn-contorno"
                             onclick="enviarComentarios()">Envía tus comentarios</button>
                     </div>

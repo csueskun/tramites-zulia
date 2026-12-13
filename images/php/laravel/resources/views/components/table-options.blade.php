@@ -9,7 +9,7 @@
                             <input name="search" value="{{ request('search') }}" type="text" class="input-search-basic-govco" id="input-basic" placeholder="Filtrar" aria-label="Filtrar">
                             <button onclick="window.location.href='{{ $action }}'" class="btn-clean-basic-govco me-2" type="button" id="btn-clean-basic" aria-label="Limpiar"><span aria-hidden="true" class="govco-svg govco-times"></span></button>
                             <div aria-hidden="true" class="line-basic-govco"></div>
-                            <button class="btn-search-basic-govco" type="submit"><span class="govco-svg govco-search" aria-hidden="true"></span></button>
+                            <button class="btn-search-basic-govco" type="submit" aria-label="Buscar"><span class="govco-svg govco-search" aria-hidden="true"></span></button>
                         </div>
                     </div>
                 </div>

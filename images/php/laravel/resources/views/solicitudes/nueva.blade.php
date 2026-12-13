@@ -267,7 +267,7 @@
                                         </div>
                                     </div>
                                     <div class="row">
-                                        <div class="col-lg-12">
+                                        <div class="col-lg-12 container-tabla">
                                             <table class="table table-general fix tabla-govco actived-events-govco min" id="requerimientos-table"
                                                 style="display: table;">
                                                 <thead>

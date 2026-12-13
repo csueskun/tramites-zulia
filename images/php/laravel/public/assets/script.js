@@ -4407,8 +4407,22 @@ function showSkipToMainContent() {
   }
 }
 
-function skipToMainContent(elementId){
-  document.getElementById('skipToMainContent').style.visibility = 'hidden';
+function skipToMainContent(event, elementId){
+  // Admite también la llamada anterior skipToMainContent('main-content').
+  if (typeof event === 'string') {
+    elementId = event;
+    event = null;
+  }
+  // El enlace apunta a #main-content: se cancela la navegación nativa para
+  // conservar el desplazamiento suave con el margen de 60px y el foco en el
+  // contenido principal. Sin JavaScript, el href hace que el enlace funcione.
+  if (event && typeof event.preventDefault === 'function') {
+    event.preventDefault();
+  }
+  const skipLink = document.getElementById('skipToMainContent');
+  if (skipLink) {
+    skipLink.style.visibility = 'hidden';
+  }
   const element = document.getElementById(elementId);
   if(element){
     element.focus();

@@ -9,14 +9,14 @@
     <link rel="stylesheet" href="{{ asset('https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css') }}"
     integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC"
     rel="stylesheet" crossorigin="anonymous">
-    <link href="{{ asset('assets/all.css') }}" rel="stylesheet" type="text/css">
+    <link href="{{ asset_versioned('assets/all.css') }}" rel="stylesheet" type="text/css">
     <!-- <link rel="stylesheet" href="{{ asset('assets/general/styles.css') }}"> -->
     <link rel="stylesheet" href="https://cdn.www.gov.co/assets/fonts/icons/Govco-icons.woff2" type="font/woff2">
     <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.1/css/all.css"
         integrity="sha384-50oBUHEmvpQ+1lW4y57PTFmhCaXp0ML5d60M1M7uH2+nqUivzIebhndOJK28anvf" crossorigin="anonymous">
-    <link href="{{ asset('assets/transversal/area-servicio.css') }}" rel="stylesheet" type="text/css">
-    <link href="{{ asset('assets/transversal/tarjetas.css') }}" rel="stylesheet" type="text/css">
-    <link rel="stylesheet" href="{{ asset('assets/form/fix.css') }}">
+    <link href="{{ asset_versioned('assets/transversal/area-servicio.css') }}" rel="stylesheet" type="text/css">
+    <link href="{{ asset_versioned('assets/transversal/tarjetas.css') }}" rel="stylesheet" type="text/css">
+    <link rel="stylesheet" href="{{ asset_versioned('assets/form/fix.css') }}">
     <!-- 
     <link href="{{ asset('assets/transversal/alerta-notificacion.css') }}" rel="stylesheet" type="text/css">
     <link href="{{ asset('assets/transversal/barra-superior.css') }}" rel="stylesheet" type="text/css">
@@ -111,15 +111,15 @@
                 <li>
                     <p>
                         Correo institucional:
-                        <a href="mailto:ministerio@ministerio.gov.co" class="btn-govco link-btn-govco"
-                            aria-label="Permite enviar correo" target="_blank">ministerio@ministerio.gov.co</a>
+                        <a href="mailto:gobernacion@nortedesantander.gov.co" class="btn-govco link-btn-govco"
+                            aria-label="Permite enviar correo" target="_blank">gobernacion@nortedesantander.gov.co</a>
                     </p>
                 </li>
                 <li>
                     <p>
                         Correo de notificaciones judiciales:
-                        <a href="mailto:judiciales@gov.co" class="btn-govco link-btn-govco"
-                            aria-label="Permite enviar correo" target="_blank">judiciales@gov.co</a>
+                        <a href="mailto:secjuridica@nortedesantander.gov.co" class="btn-govco link-btn-govco"
+                            aria-label="Permite enviar correo" target="_blank">secjuridica@nortedesantander.gov.co</a>
                     </p>
                 </li>
             </ul>
@@ -141,7 +141,7 @@
                 </a>
             </div>
             <div class="end-links-container add-link-container">
-                <a href="https://www.nortedesantander.gov.co/" target="_blank" class="btn-govco link-btn-govco" aria-label="Directorio Institucional">Directorio Institucional</a>
+                <a href="https://www.nortedesantander.gov.co/#/atencion-servicios-ciudadania/pagina/directorio-general" target="_blank" class="btn-govco link-btn-govco" aria-label="Directorio Institucional">Directorio Institucional</a>
             </div>
             <div class="end-links-container">
                 <a target="_blank" href="https://www.nortedesantander.gov.co/#/pagina/politicas-de-privacidad-y-terminos-de-uso" class="btn-govco link-btn-govco" aria-label="Políticas de privacidad y términos de uso">Políticas</a>
@@ -225,13 +225,13 @@
     <script src="{{ asset('https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js') }}"
         integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
         crossorigin="anonymous"></script>
-    <script src="{{ asset('assets/script.js') }}"></script>
-    <script src="{{ asset('assets/transversal/desplegable-accesible.js') }}"></script>
-    <script src="{{ asset('assets/transversal/barra-accesibilidad.js') }}"></script>
-    <script src="{{ asset('assets/transversal/barra-superior.js') }}"></script>
-    <script src="{{ asset('assets/transversal/volver-arriba.js') }}"></script>
-    <script src="{{ asset('assets/transversal/alerta-notificacion.js') }}"></script>
-    <script src="{{ asset('assets/transversal/barra-accesibilidad.js') }}"></script>
+    <script src="{{ asset_versioned('assets/script.js') }}"></script>
+    <script src="{{ asset_versioned('assets/transversal/desplegable-accesible.js') }}"></script>
+    <script src="{{ asset_versioned('assets/transversal/barra-accesibilidad.js') }}"></script>
+    <script src="{{ asset_versioned('assets/transversal/barra-superior.js') }}"></script>
+    <script src="{{ asset_versioned('assets/transversal/volver-arriba.js') }}"></script>
+    <script src="{{ asset_versioned('assets/transversal/alerta-notificacion.js') }}"></script>
+    <script src="{{ asset_versioned('assets/transversal/barra-accesibilidad.js') }}"></script>
     <script>
         var firstTab = true;
         document.addEventListener('focusin', function (event) {
