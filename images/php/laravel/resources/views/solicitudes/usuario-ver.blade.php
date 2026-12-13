@@ -203,7 +203,7 @@ if($solicitud->tramite_id !== 3) {
                         <div class="modal-header modal-header-govco">
                             <a href="javascript:void(0)" role="button" data-bs-dismiss="modal" class="close-btn-modal"
                                 aria-label="Cerrar" aria-expanded="false" onclick="closeModal('modal_enviar_cupl')">
-                                <span class="modal-close-govco govco-times"></span>
+                                <span aria-hidden="true" class="modal-close-govco govco-times"></span>
                             </a>
                         </div>
                         <div class="modal-body modal-body-govco" style="margin: 12px 40px !important">

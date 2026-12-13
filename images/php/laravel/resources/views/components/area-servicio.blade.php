@@ -1,6 +1,6 @@
 <div class="aservice-container">
-    <a href="/solicitudes/tutoriales" tabindex="-1" class="aservice-spacing no-decoration" id="aserviceTutorial">
-        <div class="aservice" tabindex="0">
+    <a href="/solicitudes/tutoriales" class="aservice-spacing no-decoration" id="aserviceTutorial">
+        <div class="aservice">
             <div class="aservice-item link-card">
                 <p class="aservice-text-govco aservice-link-govco aservice-spacing-card no-decoration link-tipografia-govco">
                     Te explicamos con tutoriales
@@ -22,7 +22,7 @@
             <div id="collapseOne" class="aservice-collapse collapse" aria-labelledby="headingOne">
                 <div class="aservice-body">
                     <div class="row aservice-row-govco">
-                        <span class="mail-icon-govco"></span>
+                        <span aria-hidden="true" class="mail-icon-govco"></span>
                         <div class="aservice-mailto-container">
                             <a href="mailto:transito.tramites@nortedesantander.gov.co" class="aservice-mailto-govco">
                                 Enviar correo electrónico
@@ -52,7 +52,7 @@
                                 href="javascript:void(0)"
                                 onclick="selectedOption('easy_item', 'hard_item')">
                                 <div class="aservice-item-icon-govco">
-                                    <span class="easy-icon-govco"></span>
+                                    <span aria-hidden="true" class="easy-icon-govco"></span>
                                 </div>
                                 <span>fácil</span>
                             </a>
@@ -62,7 +62,7 @@
                                 href="javascript:void(0)"
                                 onclick="selectedOption('hard_item', 'easy_item')">
                                 <div class="aservice-item-icon-govco">
-                                    <span class="hard-icon-govco"></span>
+                                    <span aria-hidden="true" class="hard-icon-govco"></span>
                                 </div>
                                 <span>difícil</span>
                             </a>

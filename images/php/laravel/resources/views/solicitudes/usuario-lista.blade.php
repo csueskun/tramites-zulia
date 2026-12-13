@@ -42,7 +42,7 @@
                             <td>{{$solicitud->usuario->documento_completo}}</td> -->
                             <td>
                                 <div>
-                                    <a class="govco-a" href="/user/solicitudes/{{$solicitud->id}}/ver">VER MÁS</a>
+                                    <a class="govco-a" href="/user/solicitudes/{{$solicitud->id}}/ver">VER DETALLE DE LA SOLICITUD</a>
                                 </div>
                             </td>
                         </tr>

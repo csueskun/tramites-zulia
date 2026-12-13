@@ -15,7 +15,7 @@
         @include('components.session-messages')
         <h1 class="">Nueva contraseña</h1>
         <div class="container-login-alerta-juridica-govco">
-            <div class="icon-informacion-login-govco"></div>
+            <div aria-hidden="true" class="icon-informacion-login-govco"></div>
         </div>
         <div class="container-login-opcion-govco">
             <form method="POST" action="/reset-password" id="reset-password-form">
@@ -28,8 +28,8 @@
                             <label for="password">Nueva contraseña</label>
                             <div class="container-input-texto-govco">
                                 <input data-confirm-input="password_confirmation" typeData="mypassword" type="password" required name="password" id="password" autocomplete="new-password" placeholder="Ejemplo: ********" aria-required="true" maxlength="20" class="@error('password') error @enderror">
-                                <div class="icon-entradas-de-texto-govco success-icon-entradas-de-texto-govco" aria-label="success" aria-hidden="true"></div>
-                                <div class="icon-entradas-de-texto-govco error-icon-entradas-de-texto-govco" aria-label="error" aria-hidden="true"></div>
+                                <div class="icon-entradas-de-texto-govco success-icon-entradas-de-texto-govco" aria-hidden="true"></div>
+                                <div class="icon-entradas-de-texto-govco error-icon-entradas-de-texto-govco" aria-hidden="true"></div>
                             </div>
                         </div>
                     </div>
@@ -38,8 +38,8 @@
                             <label for="password_confirmation">Por favor confirme su nueva contraseña</label>
                             <div class="container-input-texto-govco">
                                 <input typeData="confirm" data-password-input="password" type="password" required name="password_confirmation" id="password_confirmation" autocomplete="new-password" placeholder="Ejemplo: ********" aria-required="true" maxlength="20" class="@error('password') error @enderror">
-                                <div class="icon-entradas-de-texto-govco success-icon-entradas-de-texto-govco" aria-label="success" aria-hidden="true"></div>
-                                <div class="icon-entradas-de-texto-govco error-icon-entradas-de-texto-govco" aria-label="error" aria-hidden="true"></div>
+                                <div class="icon-entradas-de-texto-govco success-icon-entradas-de-texto-govco" aria-hidden="true"></div>
+                                <div class="icon-entradas-de-texto-govco error-icon-entradas-de-texto-govco" aria-hidden="true"></div>
                             </div>
                             @if ($errors->has('password'))
                                 @foreach ($errors->get('password') as $error)

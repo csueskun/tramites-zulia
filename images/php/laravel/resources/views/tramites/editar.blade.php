@@ -26,10 +26,8 @@
                                     <input typeData="onlyText" type="text" required name="nombre" id="nombre"
                                         aria-required="true" class="@error('nombre') error @enderror"
                                         value="{{ old('nombre') ?? $tramite->nombre }}">
-                                    <div class="icon-entradas-de-texto-govco success-icon-entradas-de-texto-govco"
-                                        aria-label="success" aria-hidden="true"></div>
-                                    <div class="icon-entradas-de-texto-govco error-icon-entradas-de-texto-govco"
-                                        aria-label="error" aria-hidden="true"></div>
+                                    <div class="icon-entradas-de-texto-govco success-icon-entradas-de-texto-govco" aria-hidden="true"></div>
+                                    <div class="icon-entradas-de-texto-govco error-icon-entradas-de-texto-govco" aria-hidden="true"></div>
                                 </div>
                                 @error('nombre')
                                     <span class="error-texto-govco alert-entradas-de-texto-govco" role="alert"
@@ -46,10 +44,8 @@
                                         class="aservice-comentarios-textarea @error('descripcion') error @enderror"
                                         style="width: 100%; height: 100px;">{{ old('descripcion') ?? $tramite->descripcion }}</textarea>
                                     <br>
-                                    <div class="icon-entradas-de-texto-govco success-icon-entradas-de-texto-govco"
-                                        aria-label="success" aria-hidden="true"></div>
-                                    <div class="icon-entradas-de-texto-govco error-icon-entradas-de-texto-govco"
-                                        aria-label="error" aria-hidden="true"></div>
+                                    <div class="icon-entradas-de-texto-govco success-icon-entradas-de-texto-govco" aria-hidden="true"></div>
+                                    <div class="icon-entradas-de-texto-govco error-icon-entradas-de-texto-govco" aria-hidden="true"></div>
                                 </div>
                                 @error('descripcion')
                                     <span class="error-texto-govco alert-entradas-de-texto-govco" role="alert"
@@ -148,7 +144,7 @@
                         <div class="modal-header modal-header-govco">
                             <a href="javascript:void(0)" role="button" data-bs-dismiss="modal" class="close-btn-modal"
                                 aria-label="Cerrar" aria-expanded="false" onclick="closeModal('modal_editar_precio')">
-                                <span class="modal-close-govco govco-times"></span>
+                                <span aria-hidden="true" class="modal-close-govco govco-times"></span>
                             </a>
                         </div>
                         <div class="modal-body modal-body-govco">
@@ -168,10 +164,8 @@
                                                     id="precio" aria-required="true"
                                                     class="@error('precio') error @enderror" value="" style="width: auto;">
                                             </div>
-                                            <div class="icon-entradas-de-texto-govco success-icon-entradas-de-texto-govco"
-                                                aria-label="success" aria-hidden="true"></div>
-                                            <div class="icon-entradas-de-texto-govco error-icon-entradas-de-texto-govco"
-                                                aria-label="error" aria-hidden="true"></div>
+                                            <div class="icon-entradas-de-texto-govco success-icon-entradas-de-texto-govco" aria-hidden="true"></div>
+                                            <div class="icon-entradas-de-texto-govco error-icon-entradas-de-texto-govco" aria-hidden="true"></div>
                                         </div>
                                         @error('precio')
                                             <span class="error-texto-govco alert-entradas-de-texto-govco" role="alert"

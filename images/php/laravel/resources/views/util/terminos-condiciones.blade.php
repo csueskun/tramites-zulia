@@ -14,7 +14,7 @@
             <div class="col-lg-8">
                 <h1 class="">Términos y condiciones</h1>
                 <div class="container-login-alerta-juridica-govco">
-                    <div class="icon-informacion-login-govco"></div>
+                    <div aria-hidden="true" class="icon-informacion-login-govco"></div>
                 </div>
                 <div class="container-login-opcion-govco mt-4">
 

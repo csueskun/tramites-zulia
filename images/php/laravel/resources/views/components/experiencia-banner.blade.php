@@ -12,7 +12,7 @@
                             href="javascript:void(0)"
                             onclick="selectedOptionBanner('easy_item_banner', 'hard_item_banner')">
                             <div class="aservice-item-icon-govco">
-                                <span class="easy-icon-govco"></span>
+                                <span aria-hidden="true" class="easy-icon-govco"></span>
                             </div>
                             <span>fácil</span>
                         </a>
@@ -22,7 +22,7 @@
                             href="javascript:void(0)"
                             onclick="selectedOptionBanner('hard_item_banner', 'easy_item_banner')">
                             <div class="aservice-item-icon-govco">
-                                <span class="hard-icon-govco"></span>
+                                <span aria-hidden="true" class="hard-icon-govco"></span>
                             </div>
                             <span>difícil</span>
                         </a>

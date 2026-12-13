@@ -48,7 +48,7 @@
                                 @if (session('success'))
                                     <div class="container-alerta-govco">
                                         <div class="alert alerta-govco alerta-success-govco asuccess" role="alert">
-                                            <span class="alerta-icon-govco alerta-icon-notificacion-govco asuccess"></span>
+                                            <span aria-hidden="true" class="alerta-icon-govco alerta-icon-notificacion-govco asuccess"></span>
                                             <p class="alerta-content-text">
                                                 {{ session('success') }}
                                             </p>
@@ -68,7 +68,7 @@
                                         <div id="solo-zulia-nueva">
                                             <div style="margin: 0 !important;max-width: 100% !important;" class="toast container-toast-govco error show" role="alert" aria-live="assertive" aria-atomic="true">
                                                 <div class="toast-header toast-header-error-govco xl">
-                                                    <span class="ascii-icon">⚠</span>
+                                                    <span aria-hidden="true" class="ascii-icon">⚠</span>
                                                     <strong class="me-auto toast-title-govco"> Advertencia</strong>
                                                 </div>
                                                 <div class="toast-body toast-body-govco">
@@ -121,7 +121,7 @@
                                                         <input typeData="onlyText" required aria-required="true" type="hidden" value="" aria-invalid="false" aria-describedby="alert-id" name="tipo_documento" id="tipo_documento_input">
                                                         <button class="btn-dropdown" type="button" id="dropdown1" data-bs-toggle="dropdown" aria-expanded="false">Elegir</button>
                                                         <div class="input-group icons-dropdown">
-                                                            <span class="input-group-text govco-icon govco-angle-down" id="dropdown-icon"></span>
+                                                            <span aria-hidden="true" class="input-group-text govco-icon govco-angle-down" id="dropdown-icon"></span>
                                                         </div>          
                                                         <div class="dropdown-menu dropdown-options-govco" aria-labelledby="dropdown1" id="documento-dropdown">
                                                             <ul>
@@ -206,7 +206,7 @@
                                     <div class="col-lg-12">
                                         <div class="container-alerta-govco">
                                             <div class="alert alerta-govco notificacion-info-govco no-max-height" role="alert">
-                                                <span class="govco-icon govco-info-circle fs-mr" aria-label="info"></span>
+                                                <span class="govco-icon govco-info-circle fs-mr" aria-hidden="true"></span>
                                                 <p>
                                                 El soporte de pago se emitirá y se enviará al correo <strong>{{ Auth::user()->email }}</strong> <br>
                                                 una vez sus requisitos sean revisados y
@@ -259,7 +259,7 @@
                                             </div>
                                             <div class="container-input-texto-govco">
                                                 <input typeData="captcha" type="text" name="captcha" id="captcha" placeholder="Ingrese el código" required class="@error('captcha') error @enderror">
-                                                <div class="icon-entradas-de-texto-govco error-icon-entradas-de-texto-govco" aria-label="error" aria-hidden="true"></div>
+                                                <div class="icon-entradas-de-texto-govco error-icon-entradas-de-texto-govco" aria-hidden="true"></div>
                                             </div>
                                             @error('captcha')
                                             <span class="error-texto-govco alert-entradas-de-texto-govco" role="alert" aria-live="assertive">{{ $message }}</span>
@@ -339,14 +339,15 @@
         document.addEventListener('DOMContentLoaded', function () {
             const dropdown = document.getElementById('dropdown1');
             const input = document.getElementById('tipo_documento_input');
-            Array.from(document.getElementsByClassName('dropdown-item')).forEach(function (item) {
+            const desplegableTipoDocumento = document.querySelector('.desplegable-govco');
+            Array.from(desplegableTipoDocumento.getElementsByClassName('dropdown-item')).forEach(function (item) {
                 item.addEventListener('click', function () {
                     setTimeout(function () {
                         document.getElementById('documento').dispatchEvent(new Event('keyup'));
                     }, 300);
                 });
             });
-            const dropdownItems = document.querySelectorAll('.dropdown-item');
+            const dropdownItems = dropdown.closest('.desplegable-govco').querySelectorAll('.dropdown-item');
             const dropdownIcon = document.getElementById('dropdown-icon');
             const dropdownMenu = document.getElementById('documento-dropdown');
 

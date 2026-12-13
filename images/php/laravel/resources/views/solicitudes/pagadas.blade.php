@@ -60,7 +60,7 @@
                                         data-bs-constancia-pago="{{$solicitud->constancia_pago ? 1 : 0}}"
                                         data-bs-certificado="{{$solicitud->certificado ? 1 : 0}}"
                                         data-bs-documentos="{{ json_encode(array_values($solicitud->documentos_usuario->toArray())) }}">
-                                        VER MÁS</a>
+                                        VER DETALLE DE LA SOLICITUD</a>
                                     @if($solicitud->fecha_validacion)
                                     @else
                                     / <a class="govco-a" href="/" data-bs-toggle="modal" data-bs-target="#validar-pago"
@@ -116,7 +116,7 @@
                     <div class="modal-header modal-header-govco">
                         <a href="javascript:void(0)" role="button" data-bs-dismiss="modal" class="close-btn-modal"
                             aria-label="Cerrar" aria-expanded="false" onclick="closeModal('modal_ver_mas')">
-                            <span class="modal-close-govco govco-times"></span>
+                            <span aria-hidden="true" class="modal-close-govco govco-times"></span>
                         </a>
                     </div>
                     <div class="modal-body modal-body-govco">
@@ -235,7 +235,7 @@
                         </div>
                         <div class="modal-body modal-body-govco">
                             <div class="modal-icon text-center">
-                                <span class="govco-icon govco-info-circle"></span>
+                                <span aria-hidden="true" class="govco-icon govco-info-circle"></span>
                             </div>
                             <h2 class="modal-title-govco mb-4 text-center margin-auto h3">Validar Pago<br><br></h2>
                             <p class="modal-text-govco text-center">¿Está seguro de validar el pago de esta solicitud?</p>

@@ -38,12 +38,12 @@
                 @if (Auth::check())
                 <div class="btn-group user-container">
                     <button type="button" class="btn btn-transparent-primary color-white btn-xsm rounded dropdown-toggle" data-bs-toggle="dropdown" data-bs-display="static" aria-expanded="false">
-                        <span class="govco-user"></span>
+                        <span aria-hidden="true" class="govco-user"></span>
                         <span class="user-label"><strong>{{ Auth::user()->label() }}</strong></span>
                     </button>
                     <ul class="dropdown-menu dropdown-menu-end dropdown-menu-lg-start">
                         <li class="user-label-xs"><h2 class="dropdown-header h5">{{ Auth::user()->label() }}</h2></li>
-                        <li><button class="dropdown-item" type="button" onclick="location.href='/logout'"><span class="govco-door-closed"></span> Cerrar sesión</button></li>
+                        <li><button class="dropdown-item" type="button" onclick="location.href='/logout'"><span aria-hidden="true" class="govco-door-closed"></span> Cerrar sesión</button></li>
                     </ul>
                 </div>
                 @endif
@@ -51,7 +51,7 @@
         </div>
         <div class="barra-inferior-govco">
           <div class="barra-logos-govco">
-                <a href="/"><span class="govco-logo-entidad"></span></a>
+                <a href="/" aria-label="Gobernación de Norte de Santander, volver a la página principal"><span class="govco-logo-entidad" aria-hidden="true"></span></a>
           </div>
         </div>
         <div class="border-bottom-govco"></div>
@@ -86,7 +86,7 @@
         <div class="first-section">
             <h2>Gobernación de Norte de Santander</h2>
             <div class="logo-container">
-                <a href="/"><span class="govco-logo-entidad"></span></a>
+                <a href="/" aria-label="Gobernación de Norte de Santander, volver a la página principal"><span class="govco-logo-entidad" aria-hidden="true"></span></a>
             </div>
             <ul class="contact-data-container">
                 <li>
@@ -141,34 +141,38 @@
                 </a>
             </div>
             <div class="end-links-container add-link-container">
-                <a href="https://www.nortedesantander.gov.co/" target="_blank" class="btn-govco link-btn-govco">Directorio Institucional</a>
+                <a href="https://www.nortedesantander.gov.co/" target="_blank" class="btn-govco link-btn-govco" aria-label="Directorio Institucional">Directorio Institucional</a>
             </div>
             <div class="end-links-container">
-                <a target="_blank" href="https://www.nortedesantander.gov.co/#/pagina/politicas-de-privacidad-y-terminos-de-uso" class="btn-govco link-btn-govco">Políticas</a>
-                <a target="_blank" href="https://www.nortedesantander.gov.co/#/mapa-del-sitio" class="btn-govco link-btn-govco">Mapa del sitio</a>
-                <a target="_blank" href="https://www.nortedesantander.gov.co/#/pagina/terminos-y-condiciones-de-uso" class="btn-govco link-btn-govco">Términos y condiciones</a>
+                <a target="_blank" href="https://www.nortedesantander.gov.co/#/pagina/politicas-de-privacidad-y-terminos-de-uso" class="btn-govco link-btn-govco" aria-label="Políticas de privacidad y términos de uso">Políticas</a>
+                <a target="_blank" href="https://www.nortedesantander.gov.co/#/mapa-del-sitio" class="btn-govco link-btn-govco" aria-label="Mapa del sitio">Mapa del sitio</a>
+                <a target="_blank" href="https://www.nortedesantander.gov.co/#/pagina/terminos-y-condiciones-de-uso" class="btn-govco link-btn-govco" aria-label="Términos y condiciones de uso">Términos y condiciones</a>
             </div>
         </div>
         <div class="second-section">
-            <a href="https://www.colombia.co/" target="_blank"><span class="govco-co mt-0"></span></a>
-            <span class="separator"></span>
-            <a href="https://www.gov.co/" target="_blank"><span class="govco-logo"></span></a>
+            <a href="https://www.colombia.co/" target="_blank" aria-label="enlace a colombia.co">
+                <span class="govco-co mt-0" aria-hidden="true"></span>
+            </a>
+            <span aria-hidden="true" class="separator"></span>
+            <a href="https://www.gov.co/" target="_blank" aria-label="enlace a gov.co">
+                <span class="govco-logo" aria-hidden="true"></span>
+            </a>
         </div>
     </footer>
 
     <div id="cookie-banner" class="cookie-banner-govco" style="display: none;">
         <div class="cookie-content">
             <div class="cookie-text">
-                <span class="govco-svg govco-cookie-bite" style="filter: var(--govcolor-svg-cobalt); width: 24px; height: 24px;"></span>
+                <span aria-hidden="true" class="govco-svg govco-cookie-bite" style="filter: var(--govcolor-svg-cobalt); width: 24px; height: 24px;"></span>
                 <p style="font-size: 14px; margin-left: 8px;">
-                    Necesitamos usar cookies para que funcione todo, si permanece aquí acepta su uso, mas informacion en <a class="link-tipografia-govco" style="font-size: 14px;" href="https://www.nortedesantander.gov.co/#/pagina/terminos-y-condiciones-de-uso">Términos y Condiciones</a>.
+                    Necesitamos usar cookies para que funcione todo, si permanece aquí acepta su uso, mas informacion en <a class="link-tipografia-govco" style="font-size: 14px;" href="https://www.nortedesantander.gov.co/#/pagina/terminos-y-condiciones-de-uso" aria-label="Términos y condiciones de uso">Términos y Condiciones</a>.
                     Usamos rastreadores los cuales se pueden identificar oprimiendo el boton 'Rastreadores en sitio'.
                 </p>
             </div>
             <div class="cookie-buttons">
-                <button type="button" class="btn-govco fill-btn-govco" onclick="closeCookieBanner()">Acepto el uso de cookies</button>
-                <button type="button" class="btn-govco fill-btn-govco" data-bs-toggle="modal" data-bs-target="#modal-rastreadores">Rastreadores de Sitio</button>
-                <button type="button" class="btn-govco outline-btn-govco" onclick="closeCookieBanner()">Rechazar</button>
+                <button type="button" class="btn-govco fill-btn-govco" onclick="closeCookieBanner()" aria-label="Acepto el uso de cookies">Acepto el uso de cookies</button>
+                <button type="button" class="btn-govco fill-btn-govco" data-bs-toggle="modal" data-bs-target="#modal-rastreadores" aria-label="Rastreadores de Sitio">Rastreadores de Sitio</button>
+                <button type="button" class="btn-govco outline-btn-govco" onclick="closeCookieBanner()" aria-label="Rechazar">Rechazar</button>
             </div>
         </div>
     </div>
@@ -180,13 +184,13 @@
       <div class="position-fixed top-50 translate-middle-y" style="right: 0; z-index: 1200;">
         <div class="barra-accesibilidad-govco d-none d-lg-flex">
           <button class="contrast" aria-label="Cambiar contraste">
-            <span class="govco-contrast"></span>
+            <span aria-hidden="true" class="govco-contrast"></span>
           </button>
           <button class="decrease-font-size" aria-label="Disminuir letra" data-decrease-limit="-5">
-            <span class="govco-font-minimize"></span>
+            <span aria-hidden="true" class="govco-font-minimize"></span>
           </button>
           <button class="increase-font-size" aria-label="Aumentar letra" data-increase-limit="5">
-            <span class="govco-font-maximize"></span>
+            <span aria-hidden="true" class="govco-font-maximize"></span>
           </button>
         </div>
       </div>
@@ -222,6 +226,7 @@
         integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
         crossorigin="anonymous"></script>
     <script src="{{ asset('assets/script.js') }}"></script>
+    <script src="{{ asset('assets/transversal/desplegable-accesible.js') }}"></script>
     <script src="{{ asset('assets/transversal/barra-accesibilidad.js') }}"></script>
     <script src="{{ asset('assets/transversal/barra-superior.js') }}"></script>
     <script src="{{ asset('assets/transversal/volver-arriba.js') }}"></script>

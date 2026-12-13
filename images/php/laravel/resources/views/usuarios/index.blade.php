@@ -89,7 +89,7 @@
                         </div>
                         <div class="modal-body modal-body-govco" style="margin: 12px 40px !important">
                             <div class="modal-icon center-elements-govco">
-                                <span class="modal-icon-govco modal-warning-icon"></span>
+                                <span aria-hidden="true" class="modal-icon-govco modal-warning-icon"></span>
                             </div>
                             <p class="modal-title modal-title-govco text-center">
                                 ¿Está seguro de eliminar este usuario?

@@ -71,7 +71,7 @@
                                         data-bs-constancia-pago="{{$solicitud->constancia_pago ? 1 : 0}}"
                                         data-bs-certificado="{{$solicitud->certificado ? 1 : 0}}"
                                         data-bs-documentos="{{ json_encode(array_values($solicitud->documentos_usuario->toArray())) }}">
-                                        VER MÁS</a> /
+                                        VER DETALLE DE LA SOLICITUD</a> /
                                     <a class="govco-a" href="https://portal-gov.tns.co/" target="_blank" >ABRIR PORTAL TNS</a> 
                                     @if ($solicitud->recibo_pago == null)
                                     @if ($solicitud->tramite_id == 3)
@@ -144,7 +144,7 @@
                     <div class="modal-header modal-header-govco">
                         <a href="javascript:void(0)" role="button" data-bs-dismiss="modal" class="close-btn-modal"
                             aria-label="Cerrar" aria-expanded="false" onclick="closeModal('modal_ver_mas')">
-                            <span class="modal-close-govco govco-times"></span>
+                            <span aria-hidden="true" class="modal-close-govco govco-times"></span>
                         </a>
                     </div>
                     <div class="modal-body modal-body-govco">
@@ -236,7 +236,7 @@
                         <div class="modal-header modal-header-govco">
                             <a href="javascript:void(0)" role="button" data-bs-dismiss="modal" class="close-btn-modal"
                                 aria-label="Cerrar" aria-expanded="false" onclick="closeModal('modal_enviar_recibo')">
-                                <span class="modal-close-govco govco-times"></span>
+                                <span aria-hidden="true" class="modal-close-govco govco-times"></span>
                             </a>
                         </div>
                         <div class="modal-body modal-body-govco">
@@ -276,8 +276,8 @@
                                     <label for="link_pago">Link de pago</label>
                                     <div class="container-input-texto-govco">
                                         <input type="text" name="link_pago" id="link_pago" placeholder="https://oficinavirtual.tns.co/RecPago/Accesar?">
-                                        <div class="icon-entradas-de-texto-govco success-icon-entradas-de-texto-govco" aria-label="success" aria-hidden="true"></div>
-                                        <div class="icon-entradas-de-texto-govco error-icon-entradas-de-texto-govco" aria-label="error" aria-hidden="true"></div>
+                                        <div class="icon-entradas-de-texto-govco success-icon-entradas-de-texto-govco" aria-hidden="true"></div>
+                                        <div class="icon-entradas-de-texto-govco error-icon-entradas-de-texto-govco" aria-hidden="true"></div>
                                     </div>
                                 </div>
                             </div>
@@ -319,7 +319,7 @@
                         </div>
                         <div class="modal-body modal-body-govco">
                             <div class="modal-icon text-center">
-                                <span class="govco-icon govco-info-circle"></span>
+                                <span aria-hidden="true" class="govco-icon govco-info-circle"></span>
                             </div>
                             <h2 class="modal-title-govco mb-4 text-center h3">¿Está seguro de rechazar esta solicitud?</h2>
                             <p class="modal-text-govco text-center">Por favor escriba el motivo del rechazo de la solicitud.</p>
@@ -355,7 +355,7 @@
                         <div class="modal-header modal-header-govco">
                             <a href="javascript:void(0)" role="button" data-bs-dismiss="modal" class="close-btn-modal"
                                 aria-label="Cerrar" aria-expanded="false" onclick="closeModal('modal_enviar_cupl')">
-                                <span class="modal-close-govco govco-times"></span>
+                                <span aria-hidden="true" class="modal-close-govco govco-times"></span>
                             </a>
                         </div>
                         <div class="modal-body modal-body-govco">

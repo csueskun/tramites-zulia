@@ -13,7 +13,7 @@
 @if (session('success'))
 <div class="container-alerta-govco">
     <div class="alert alerta-govco alerta-success-govco asuccess" role="alert">
-        <span class="alerta-icon-govco alerta-icon-notificacion-govco asuccess"></span>
+        <span aria-hidden="true" class="alerta-icon-govco alerta-icon-notificacion-govco asuccess"></span>
         <p class="alerta-content-text">
             {{ session('success') }} <a href="/login" class="alert-link alerta-link asuccess">Iniciar sesión</a>
         </p>
@@ -25,7 +25,7 @@
     <div class="col-lg-6">
         <h1 class="">Crear nuevo usuario</h1>
         <div class="container-login-alerta-juridica-govco">
-            <div class="icon-informacion-login-govco"></div>
+            <div aria-hidden="true" class="icon-informacion-login-govco"></div>
             <p>Para crear un nuevo usuario, por favor completa el siguiente formulario con tu información personal.</p>
         </div>
         <div class="login-label-govco mt-2">
@@ -68,7 +68,7 @@
                                 <input typeData="onlyText" required aria-required="true" type="hidden" value="" aria-invalid="false" aria-describedby="alert-id" name="tipo_documento" id="tipo_documento_input">
                                 <button class="btn-dropdown" type="button" id="dropdown1" data-bs-toggle="dropdown" aria-expanded="false">Elegir</button>
                                 <div class="input-group icons-dropdown">
-                                    <span class="input-group-text govco-icon govco-angle-down" id="dropdown-icon"></span>
+                                    <span aria-hidden="true" class="input-group-text govco-icon govco-angle-down" id="dropdown-icon"></span>
                                 </div>          
                                 <div class="dropdown-menu dropdown-options-govco" aria-labelledby="dropdown1" style="">
                                     <ul>
@@ -89,7 +89,7 @@
                             document.addEventListener('DOMContentLoaded', function () {
                                 const dropdown = document.getElementById('dropdown1');
                                 const input = document.getElementById('tipo_documento_input');
-                                const dropdownItems = document.querySelectorAll('.dropdown-item');
+                                const dropdownItems = dropdown.closest('.desplegable-govco').querySelectorAll('.dropdown-item');
                                 const dropdownIcon = document.getElementById('dropdown-icon');
                                 const dropdownMenu = document.querySelector('.dropdown-menu');
 
@@ -213,7 +213,7 @@
                             </div>
                             <div class="input-container actived-events-govco">
                                 <input typeData="captcha" type="text" name="captcha" id="captcha" placeholder="Ingrese el código" required class="@error('captcha') error @enderror">
-                                <div class="icon-entradas-de-texto-govco error-icon-entradas-de-texto-govco" aria-label="error" aria-hidden="true"></div>
+                                <div class="icon-entradas-de-texto-govco error-icon-entradas-de-texto-govco" aria-hidden="true"></div>
                             </div>
                             @error('captcha')
                             <span class="error-texto-govco alert-entradas-de-texto-govco" role="alert" aria-live="assertive">{{ $message }}</span>
@@ -255,7 +255,8 @@
             @endif
 
 
-            Array.from(document.getElementsByClassName('dropdown-item')).forEach(function (item) {
+            const desplegableTipoDocumento = document.querySelector('.desplegable-govco');
+            Array.from(desplegableTipoDocumento.getElementsByClassName('dropdown-item')).forEach(function (item) {
                 item.addEventListener('click', function () {
                     setTimeout(function () {
                         document.getElementById('documento').dispatchEvent(new Event('keyup'));

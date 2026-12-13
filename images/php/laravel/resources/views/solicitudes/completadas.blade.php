@@ -75,7 +75,7 @@
                                         data-bs-comentario="{{$solicitud->comentario}}"
                                         data-bs-documentos="{{ json_encode(array_values($solicitud->documentos_usuario->toArray())) }}"
                                         data-bs-envia-certificado="{{ $solicitud->tramite_id == 3 ? '1' : '0' }}">
-                                        VER MÁS</a>
+                                        VER DETALLE DE LA SOLICITUD</a>
                                     @if (Auth::user()->role === 'ADMIN')
                                     @if($solicitud->tramite_id == 3)
                                     / <a class="govco-a" href="/" data-bs-toggle="modal" data-bs-target="#enviar-certificado"
@@ -136,7 +136,7 @@
                     <div class="modal-header modal-header-govco">
                         <a href="javascript:void(0)" role="button" data-bs-dismiss="modal" class="close-btn-modal"
                             aria-label="Cerrar" aria-expanded="false" onclick="closeModal('modal_ver_mas')">
-                            <span class="modal-close-govco govco-times"></span>
+                            <span aria-hidden="true" class="modal-close-govco govco-times"></span>
                         </a>
                     </div>
                     <div class="modal-body modal-body-govco">
@@ -238,7 +238,7 @@
                         <div class="modal-header modal-header-govco">
                             <a href="javascript:void(0)" role="button" data-bs-dismiss="modal" class="close-btn-modal"
                                 aria-label="Cerrar" aria-expanded="false" onclick="closeModal('modal_enviar_certificado')">
-                                <span class="modal-close-govco govco-times"></span>
+                                <span aria-hidden="true" class="modal-close-govco govco-times"></span>
                             </a>
                         </div>
                         <div class="modal-body modal-body-govco">

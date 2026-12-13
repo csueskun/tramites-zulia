@@ -102,7 +102,7 @@
                                 <div id="solo-zulia">
                                     <div style="margin: 0 !important;max-width: 100% !important;" class="toast container-toast-govco error show" id="fixedtoast" data-autohide="false" role="alert" aria-live="assertive" aria-atomic="true">
                                         <div class="toast-header toast-header-error-govco xl">
-                                            <span class="ascii-icon">⚠</span>
+                                            <span aria-hidden="true" class="ascii-icon">⚠</span>
                                             <strong class="me-auto toast-title-govco"> Advertencia</strong>
                                         </div>
                                         <div class="toast-body toast-body-govco">
@@ -137,24 +137,24 @@
                                                         <label for="categoria-licencia" class="checkbox-label-govco me-2">
                                                             <input name="categoria-licencia[]" value="A1" type="checkbox" checked="checked">A1
                                                         </label>
-                                                        <span data-bs-toggle="tooltip" data-bs-html="true" title="Motocicletas hasta 125 c.c. de cilindrado.">
-                                                            <span class="govco-info-circle"></span>
+                                                        <span tabindex="0" data-bs-toggle="tooltip" data-bs-html="true" title="Motocicletas hasta 125 c.c. de cilindrado.">
+                                                            <span aria-hidden="true" class="govco-info-circle"></span>
                                                         </span>
                                                     </td>
                                                     <td>
                                                         <label for="categoria-licencia" class="checkbox-label-govco me-2">
                                                             <input name="categoria-licencia[]" value="B1" type="checkbox">B1
                                                         </label>
-                                                        <span data-bs-toggle="tooltip" data-bs-html="true" title="Automóviles, camperos, camionetas y microbuses de servicio particular.">
-                                                            <span class="govco-info-circle"></span>
+                                                        <span tabindex="0" data-bs-toggle="tooltip" data-bs-html="true" title="Automóviles, camperos, camionetas y microbuses de servicio particular.">
+                                                            <span aria-hidden="true" class="govco-info-circle"></span>
                                                         </span>
                                                     </td>
                                                     <td>
                                                         <label for="categoria-licencia" class="checkbox-label-govco me-2">
                                                             <input name="categoria-licencia[]" value="C1" type="checkbox">C1
                                                         </label>
-                                                        <span data-bs-toggle="tooltip" data-bs-html="true" title="Automóviles, camperos, camionetas y microbuses de servicio público.">
-                                                            <span class="govco-info-circle"></span>
+                                                        <span tabindex="0" data-bs-toggle="tooltip" data-bs-html="true" title="Automóviles, camperos, camionetas y microbuses de servicio público.">
+                                                            <span aria-hidden="true" class="govco-info-circle"></span>
                                                         </span>
                                                     </td>
                                                 </tr>
@@ -163,24 +163,24 @@
                                                         <label for="categoria-licencia" class="checkbox-label-govco me-2">
                                                             <input name="categoria-licencia[]" value="A2" type="checkbox">A2
                                                         </label>
-                                                        <span data-bs-toggle="tooltip" data-bs-html="true" title="Motocicletas, motociclos y mototriciclos de más de 125 c.c. de cilindrado.">
-                                                            <span class="govco-info-circle"></span>
+                                                        <span tabindex="0" data-bs-toggle="tooltip" data-bs-html="true" title="Motocicletas, motociclos y mototriciclos de más de 125 c.c. de cilindrado.">
+                                                            <span aria-hidden="true" class="govco-info-circle"></span>
                                                         </span>
                                                     </td>
                                                     <td>
                                                         <label for="categoria-licencia" class="checkbox-label-govco me-2">
                                                             <input name="categoria-licencia[]" value="B2" type="checkbox">B2
                                                         </label>
-                                                        <span data-bs-toggle="tooltip" data-bs-html="true" title="Camiones, rígidos, busetas y buses para el servicio particular.">
-                                                            <span class="govco-info-circle"></span>
+                                                        <span tabindex="0" data-bs-toggle="tooltip" data-bs-html="true" title="Camiones, rígidos, busetas y buses para el servicio particular.">
+                                                            <span aria-hidden="true" class="govco-info-circle"></span>
                                                         </span>
                                                     </td>
                                                     <td>
                                                         <label for="categoria-licencia" class="checkbox-label-govco me-2">
                                                             <input name="categoria-licencia[]" value="C2" type="checkbox">C2
                                                         </label>
-                                                        <span data-bs-toggle="tooltip" data-bs-html="true" title="Camiones, rígidos, busetas y buses para el servicio público.">
-                                                            <span class="govco-info-circle"></span>
+                                                        <span tabindex="0" data-bs-toggle="tooltip" data-bs-html="true" title="Camiones, rígidos, busetas y buses para el servicio público.">
+                                                            <span aria-hidden="true" class="govco-info-circle"></span>
                                                         </span>
                                                     </td>
                                                 </tr>
@@ -190,16 +190,16 @@
                                                         <label for="categoria-licencia" class="checkbox-label-govco me-2">
                                                             <input name="categoria-licencia[]" value="B3" type="checkbox">B3
                                                         </label>
-                                                        <span data-bs-toggle="tooltip" data-bs-html="true" title="Vehículos articulados de servicio particular.">
-                                                            <span class="govco-info-circle"></span>
+                                                        <span tabindex="0" data-bs-toggle="tooltip" data-bs-html="true" title="Vehículos articulados de servicio particular.">
+                                                            <span aria-hidden="true" class="govco-info-circle"></span>
                                                         </span>
                                                     </td>
                                                     <td>
                                                         <label for="categoria-licencia" class="checkbox-label-govco me-2">
                                                             <input name="categoria-licencia[]" value="C3" type="checkbox">C3
                                                         </label>
-                                                        <span data-bs-toggle="tooltip" data-bs-html="true" title="Vehículos articulados de servicio público.">
-                                                            <span class="govco-info-circle"></span>
+                                                        <span tabindex="0" data-bs-toggle="tooltip" data-bs-html="true" title="Vehículos articulados de servicio público.">
+                                                            <span aria-hidden="true" class="govco-info-circle"></span>
                                                         </span>
                                                     </td>
                                                 </tr>
@@ -266,7 +266,7 @@
                     </div>
                     <div class="modal-body modal-body-govco center-elements-govco">
                       <div class="modal-icon">
-                        <span class="govco-icon govco-info-circle"></span>
+                        <span aria-hidden="true" class="govco-icon govco-info-circle"></span>
                       </div>
                       <h2 class="modal-title-govco confirmation-govco h3">
                         Tener en cuenta

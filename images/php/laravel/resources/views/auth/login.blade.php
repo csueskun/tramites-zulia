@@ -59,7 +59,7 @@
                             </div>
                             <div class="input-container actived-events-govco">
                                 <input typeData="captcha" type="text" name="captcha" id="captcha" placeholder="Ingrese el código" required class="@error('captcha') error @enderror">
-                                <div class="icon-entradas-de-texto-govco error-icon-entradas-de-texto-govco" aria-label="error" aria-hidden="true"></div>
+                                <div class="icon-entradas-de-texto-govco error-icon-entradas-de-texto-govco" aria-hidden="true"></div>
                             </div>
                             @error('captcha')
                             <span class="error-texto-govco alert-entradas-de-texto-govco" role="alert" aria-live="assertive">{{ $message }}</span>
@@ -106,7 +106,7 @@
                     </div>
                     <div class="modal-body modal-body-govco center-elements-govco">
                         <div class="modal-icon">
-                            <span class="modal-icon-govco modal-warning-icon"></span>
+                            <span aria-hidden="true" class="modal-icon-govco modal-warning-icon"></span>
                         </div>
                         <h2 class="modal-title-govco warning-govco h3">
                             Atención

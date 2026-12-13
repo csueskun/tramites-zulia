@@ -55,11 +55,11 @@
                                         data-bs-constancia-pago="{{$solicitud->constancia_pago ? 1 : 0}}"
                                         data-bs-certificado="{{$solicitud->certificado ? 1 : 0}}"
                                         data-bs-documentos="{{ json_encode(array_values($solicitud->documentos_usuario->toArray())) }}">
-                                        VER MÁS</a> /
+                                        VER DETALLE DE LA SOLICITUD</a> /
                                     <a class="govco-a comentarios-trigger" href="#" data-bs-toggle="modal" data-bs-target="#comentarios-modal"
                                         data-bs-id="{{$solicitud->id}}"
                                         data-bs-comentarios="{{ json_encode($solicitud->comentarios) }}">
-                                        COMENTARIOS</a>
+                                        VER COMENTARIOS DE LA SOLICITUD</a>
                                 </div>
                             </td>
                         </tr>
@@ -106,7 +106,7 @@
                     <div class="modal-header modal-header-govco">
                         <a href="javascript:void(0)" role="button" data-bs-dismiss="modal" class="close-btn-modal"
                             aria-label="Cerrar" aria-expanded="false" onclick="closeModal('modal_ver_mas')">
-                            <span class="modal-close-govco govco-times"></span>
+                            <span aria-hidden="true" class="modal-close-govco govco-times"></span>
                         </a>
                     </div>
                     <div class="modal-body modal-body-govco">

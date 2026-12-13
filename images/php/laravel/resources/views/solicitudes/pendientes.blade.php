@@ -51,11 +51,11 @@
                                         data-bs-correoelectronico="{{$solicitud->usuario->email}}"
                                         data-bs-documentos="{{ json_encode(array_values($solicitud->documentos_usuario->toArray())) }}"
                                         data-bs-comentarios="{{ json_encode($solicitud->comentarios) }}">
-                                        VER MÁS</a> /
+                                        VER DETALLE DE LA SOLICITUD</a> /
                                     <a class="govco-a comentarios-trigger" href="#" data-bs-toggle="modal" data-bs-target="#comentarios-modal"
                                         data-bs-id="{{$solicitud->id}}"
                                         data-bs-comentarios="{{ json_encode($solicitud->comentarios) }}">
-                                        COMENTARIOS</a> /
+                                        VER COMENTARIOS DE LA SOLICITUD</a> /
                                     <a class="govco-a" href="/" data-bs-toggle="modal" data-bs-target="#aceptar-solicitud"
                                         data-bs-action="/solicitudes/{{$solicitud->id}}"
                                         data-bs-usuario-id="{{ $solicitud->id }}">
@@ -110,7 +110,7 @@
                     <div class="modal-header modal-header-govco">
                         <a href="javascript:void(0)" role="button" data-bs-dismiss="modal" class="close-btn-modal"
                             aria-label="Cerrar" aria-expanded="false" onclick="closeModal('modal_ver_mas')">
-                            <span class="modal-close-govco govco-times"></span>
+                            <span aria-hidden="true" class="modal-close-govco govco-times"></span>
                         </a>
                     </div>
                     <div class="modal-body modal-body-govco">
@@ -187,7 +187,7 @@
                         </div>
                         <div class="modal-body modal-body-govco">
                             <div class="modal-icon text-center">
-                                <span class="govco-icon govco-info-circle"></span>
+                                <span aria-hidden="true" class="govco-icon govco-info-circle"></span>
                             </div>
                             <h2 class="modal-title-govco mb-4 text-center h3">¿Está seguro de rechazar esta solicitud?</h2>
                             <p class="modal-text-govco text-center">Por favor, ingrese el motivo del rechazo:</p>
@@ -225,7 +225,7 @@
                         </div>
                         <div class="modal-body modal-body-govco">
                             <div class="modal-icon text-center">
-                                <span class="govco-icon govco-info-circle"></span>
+                                <span aria-hidden="true" class="govco-icon govco-info-circle"></span>
                             </div>
                             <h2 class="modal-title-govco mb-4 text-center h3">¿Está seguro de aceptar esta solicitud?</h2>
                             <p class="modal-text-govco text-center">Esta acción aprobará el trámite solicitado.</p>

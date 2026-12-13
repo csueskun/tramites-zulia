@@ -15,7 +15,7 @@
         @if (session('success'))
         <div class="container-alerta-govco">
             <div class="alert alerta-govco alerta-success-govco asuccess" role="alert">
-                <span class="alerta-icon-govco alerta-icon-notificacion-govco asuccess"></span>
+                <span aria-hidden="true" class="alerta-icon-govco alerta-icon-notificacion-govco asuccess"></span>
                 <p class="alerta-content-text">
                     {{ session('success') }}
                 </p>
@@ -25,7 +25,7 @@
         @endif
         <h1 class="">Verificar correo</h1>
         <div class="container-login-alerta-juridica-govco">
-            <div class="icon-informacion-login-govco"></div>
+            <div aria-hidden="true" class="icon-informacion-login-govco"></div>
         </div>
         <div class="container-login-opcion-govco" data-container-persona="natural">
             <form method="POST" action="/usuarios/verificar">
@@ -37,8 +37,8 @@
                             <label for="verification_code">Código de verificación *</label>
                             <div class="container-input-texto-govco">
                                 <input required type="text" name="verification_code" id="verification_code" aria-required="true" class="@error('verification_code') error @enderror" value="{{ old('verification_code') }}">
-                                <div class="icon-entradas-de-texto-govco success-icon-entradas-de-texto-govco" aria-label="success" aria-hidden="true"></div>
-                                <div class="icon-entradas-de-texto-govco error-icon-entradas-de-texto-govco" aria-label="error" aria-hidden="true"></div>
+                                <div class="icon-entradas-de-texto-govco success-icon-entradas-de-texto-govco" aria-hidden="true"></div>
+                                <div class="icon-entradas-de-texto-govco error-icon-entradas-de-texto-govco" aria-hidden="true"></div>
                             </div>
                             @error('verification_code')
                             <span class="error-texto-govco alert-entradas-de-texto-govco" role="alert" aria-live="assertive">{{ $message }}</span>
@@ -71,8 +71,8 @@
                         <label for="email_alternativo">Correo alternativo *</label>
                         <div class="container-input-texto-govco">
                             <input required type="email" name="email_alternativo" id="email_alternativo" autocomplete="email" aria-required="true" class="@error('email_alternativo') error @enderror" value="{{ old('email_alternativo') }}">
-                            <div class="icon-entradas-de-texto-govco success-icon-entradas-de-texto-govco" aria-label="success" aria-hidden="true"></div>
-                            <div class="icon-entradas-de-texto-govco error-icon-entradas-de-texto-govco" aria-label="error" aria-hidden="true"></div>
+                            <div class="icon-entradas-de-texto-govco success-icon-entradas-de-texto-govco" aria-hidden="true"></div>
+                            <div class="icon-entradas-de-texto-govco error-icon-entradas-de-texto-govco" aria-hidden="true"></div>
                         </div>
                         @error('email_alternativo')
                         <span class="error-texto-govco alert-entradas-de-texto-govco" role="alert" aria-live="assertive">{{ $message }}</span>

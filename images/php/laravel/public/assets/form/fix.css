@@ -563,6 +563,16 @@ li.user-label-xs{
     color: var(--govcolor-cobalt);
 }
 
+/* CC5: el cuerpo del acordeón tiene fondo solitude (#E5ECF8). El havelock
+   (#4672C8) daba 3.93:1, por debajo del 4.5:1 exigido; con cobalt se cumple.
+   Se fija en todos los estados para que gane a .link-tipografia-govco:hover. */
+.body-accordion-govco .link-tipografia-govco,
+.body-accordion-govco .link-tipografia-govco:hover,
+.body-accordion-govco .link-tipografia-govco:focus-visible,
+.body-accordion-govco .link-tipografia-govco:visited {
+    color: var(--govcolor-cobalt);
+}
+
 .display-flex {
     display: flex !important;
 }

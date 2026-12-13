@@ -57,7 +57,7 @@
                                         data-bs-constancia-pago="{{$solicitud->constancia_pago ? 1 : 0}}"
                                         data-bs-certificado="{{$solicitud->certificado ? 1 : 0}}"
                                         data-bs-documentos="{{ json_encode(array_values($solicitud->documentos_usuario->toArray())) }}">
-                                        VER MÁS</a>
+                                        VER DETALLE DE LA SOLICITUD</a>
                                 </div>
                             </td>
                         </tr>

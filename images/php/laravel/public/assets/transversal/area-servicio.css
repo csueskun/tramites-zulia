@@ -10,10 +10,23 @@
 
 .aservice:focus-visible,
 .aservice.focus {
-	border-radius: 8px !important;
-	background-color: var(--govcolor-white);
-	outline-offset: max(0.15rem, 0.15rem);
-	outline: max(0.125rem, 0.125rem) solid var(--govcolor-black);
+    border-radius: 8px !important;
+    background-color: var(--govcolor-white);
+    outline-offset: max(0.15rem, 0.15rem);
+    outline: max(0.125rem, 0.125rem) solid var(--govcolor-black);
+}
+
+/* El enlace de la tarjeta es el elemento que recibe el foco (CC32), así que el
+   anillo se dibuja sobre la tarjeta para que se vea igual que antes. */
+.aservice-spacing:focus-visible {
+    outline: none;
+}
+
+.aservice-spacing:focus-visible .aservice {
+    border-radius: 8px !important;
+    background-color: var(--govcolor-white);
+    outline-offset: max(0.15rem, 0.15rem);
+    outline: max(0.125rem, 0.125rem) solid var(--govcolor-black);
 }
 
 .aservice-item {
