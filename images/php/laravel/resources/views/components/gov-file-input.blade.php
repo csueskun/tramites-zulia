@@ -1,10 +1,10 @@
 <div class="carga-archivo-govco actived-events-govco mb-4" id="container_file_{{ $name }}">
+    <label for="{{ $name }}">{{ $descripcion }} {{ $required ? '*' : '' }}</label><br>
     <div class="loader-carga-archivo-govco">
         <div class="all-input-carga-archivo-govco">
             <input {{ $required ? 'required' : '' }} type="file" name="file_{{ $name }}" id="file_{{ $name }}"
                 class="input-carga-archivo-govco active" data-error="0" data-action="{{ $name }}FileUpload"
                 data-action-delete="{{ $name }}DeleteFile"/>
-            <!-- <label for="{{ $name }}" class="label-carga-archivo-govco">&nbsp;</label> -->
             <label for="file_{{ $name }}" class="container-input-carga-archivo-govco">
                 <span class="button-file-carga-archivo-govco">Seleccionar
                     archivo</span>

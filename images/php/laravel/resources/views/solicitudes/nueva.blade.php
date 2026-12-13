@@ -76,6 +76,7 @@
                                                 </div>
                                             </div>
                                         </div>
+                                        <br/><br/>
                                         @endif
                                         <div class="row">
                                             @if ($vehiculo !== 'TODOS')
@@ -95,6 +96,29 @@
                                             </p>
                                             @endif
                                         </div>
+
+                                        <div class="row">
+                                            <div class="col-lg-12 container-tabla">
+                                                <table class="table table-general fix tabla-govco actived-events-govco min" id="requerimientos-table"
+                                                    style="display: table;">
+                                                    <thead>
+                                                        <tr>
+                                                            <th>Tenga en cuenta que debe contar con los siguientes requisitos</th>
+                                                        </tr>
+                                                    </thead>
+                                                    <tbody data-tramite-field="requerimientos">
+                                                        @foreach ($tramite->requerimientos as $requerimiento)
+                                                            @if ($requerimiento->tipo == 'MENCION' && in_array($requerimiento->vehiculo, ['TODOS', $vehiculo]) && in_array($requerimiento->persona, ['TODOS', $persona]))
+                                                                <tr>
+                                                                    <td>{{ $requerimiento->descripcion }}</td>
+                                                                </tr>
+                                                            @endif
+                                                        @endforeach
+                                                    </tbody>
+                                                </table>
+                                            </div>
+                                        </div>
+                                        
                                         <div class="login-label-govco mt-4">
                                             <p>Los campos marcados con <span aria-hidden="true">*</span> son obligatorios</p>
                                         </div>
@@ -264,27 +288,6 @@
                                             @error('captcha')
                                             <span class="error-texto-govco alert-entradas-de-texto-govco" role="alert" aria-live="assertive">{{ $message }}</span>
                                             @enderror
-                                        </div>
-                                    </div>
-                                    <div class="row">
-                                        <div class="col-lg-12 container-tabla">
-                                            <table class="table table-general fix tabla-govco actived-events-govco min" id="requerimientos-table"
-                                                style="display: table;">
-                                                <thead>
-                                                    <tr>
-                                                        <th>Tenga en cuenta que debe contar con los siguientes requisitos</th>
-                                                    </tr>
-                                                </thead>
-                                                <tbody data-tramite-field="requerimientos">
-                                                    @foreach ($tramite->requerimientos as $requerimiento)
-                                                        @if ($requerimiento->tipo == 'MENCION' && in_array($requerimiento->vehiculo, ['TODOS', $vehiculo]) && in_array($requerimiento->persona, ['TODOS', $persona]))
-                                                            <tr>
-                                                                <td>{{ $requerimiento->descripcion }}</td>
-                                                            </tr>
-                                                        @endif
-                                                    @endforeach
-                                                </tbody>
-                                            </table>
                                         </div>
                                     </div>
                                     <div class="col-lg-12 mt-4 cookie-buttons">
