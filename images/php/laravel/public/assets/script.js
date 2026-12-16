@@ -4395,6 +4395,44 @@ function validateForm(form) {
   return isValid;
 }
 
+// Selector del elemento que sustituye al <main id="main-content"> como destino
+// del enlace "SALTAR A CONTENIDO PRINCIPAL". Cualquier vista puede marcar su
+// contenido principal con data-main-content-target.
+var MAIN_CONTENT_TARGET_SELECTOR = '[data-main-content-target]';
+
+/**
+ * Resuelve el destino del enlace de salto al contenido principal.
+ * Prioriza el elemento marcado con data-main-content-target; si no existe,
+ * usa el id recibido y, en último caso, 'main-content'.
+ */
+function resolveMainContentTarget(fallbackId) {
+  const marked = document.querySelector(MAIN_CONTENT_TARGET_SELECTOR);
+  if (marked) {
+    return marked;
+  }
+  return document.getElementById(fallbackId || 'main-content');
+}
+
+/**
+ * Mantiene el href del enlace sincronizado con el destino real, para que los
+ * lectores de pantalla anuncien el elemento al que realmente lleva. Sin
+ * JavaScript se conserva el href estático (#main-content) del componente Blade.
+ */
+function syncSkipToMainContentHref() {
+  const skipLink = document.getElementById('skipToMainContent');
+  if (!skipLink) return;
+  const target = resolveMainContentTarget('main-content');
+  if (target && target.id) {
+    skipLink.setAttribute('href', '#' + target.id);
+  }
+}
+
+if (document.readyState === 'loading') {
+  document.addEventListener('DOMContentLoaded', syncSkipToMainContentHref);
+} else {
+  syncSkipToMainContentHref();
+}
+
 function showSkipToMainContent() {
   if(!firstTab) return;
   firstTab = false;
@@ -4413,9 +4451,9 @@ function skipToMainContent(event, elementId){
     elementId = event;
     event = null;
   }
-  // El enlace apunta a #main-content: se cancela la navegación nativa para
-  // conservar el desplazamiento suave con el margen de 60px y el foco en el
-  // contenido principal. Sin JavaScript, el href hace que el enlace funcione.
+  // El enlace apunta al contenido principal: se cancela la navegación nativa
+  // para conservar el desplazamiento suave con el margen de 60px y el foco en
+  // el contenido principal. Sin JavaScript, el href hace que el enlace funcione.
   if (event && typeof event.preventDefault === 'function') {
     event.preventDefault();
   }
@@ -4423,7 +4461,7 @@ function skipToMainContent(event, elementId){
   if (skipLink) {
     skipLink.style.visibility = 'hidden';
   }
-  const element = document.getElementById(elementId);
+  const element = resolveMainContentTarget(elementId);
   if(element){
     element.focus();
     const offset = 60; // Adjust this value for the desired padding

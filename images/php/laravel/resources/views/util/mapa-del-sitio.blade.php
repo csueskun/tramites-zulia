@@ -33,26 +33,6 @@
                     <li><a class="link-tipografia-govco" href="/solicitudes/tutoriales">Tutoriales de trámites</a></li>
                 </ul>
 
-                <h2 class="h5">Administración de trámites:</h2>
-                <ul>
-                    <li><a class="link-tipografia-govco" href="/admin/home">Inicio de administración</a></li>
-                    <li><a class="link-tipografia-govco" href="/solicitudes/pendientes">Solicitudes pendientes</a></li>
-                    <li><a class="link-tipografia-govco" href="/solicitudes/aceptadas">Solicitudes aceptadas</a></li>
-                    <li><a class="link-tipografia-govco" href="/solicitudes/rechazadas">Solicitudes rechazadas</a></li>
-                    <li><a class="link-tipografia-govco" href="/solicitudes/consolidadas">Solicitudes consolidadas</a></li>
-                    <li><a class="link-tipografia-govco" href="/solicitudes/pagadas">Solicitudes pagadas</a></li>
-                    <li><a class="link-tipografia-govco" href="/solicitudes/completas">Solicitudes completadas</a></li>
-                    <li><a class="link-tipografia-govco" href="/tramites">Administrar trámites</a></li>
-                    <li><a class="link-tipografia-govco" href="/tramites">Editar un trámite</a></li>
-                    <li><a class="link-tipografia-govco" href="/admin/reports/master-fees">Reporte de tarifas de trámites</a></li>
-                    <li><a class="link-tipografia-govco" href="/admin/reports/users-summary">Reporte de usuarios</a></li>
-                </ul>
-
-                <h2 class="h5">Radicador:</h2>
-                <ul>
-                    <li><a class="link-tipografia-govco" href="/radicador/home">Inicio de radicador</a></li>
-                </ul>
-
                 <h2 class="h5">Cuenta y acceso:</h2>
                 <ul>
                     <li><a class="link-tipografia-govco" href="/login">Iniciar sesión</a></li>

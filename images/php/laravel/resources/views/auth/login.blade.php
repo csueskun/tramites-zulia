@@ -13,7 +13,7 @@
 <div class="card">
     <div class="card-body d-flex justify-content-center" style="background-color: var(--govcolor-white-smoke);">
 
-    <div class="card login-container">
+    <div class="card login-container" data-main-content-target tabindex="-1">
     <div class="card-body">
             <h1 style="font-size: 2.2em">Inicio de sesión</h1>
             <div class="login-label-govco mt-4">

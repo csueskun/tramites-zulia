@@ -40,7 +40,7 @@
                         @endforeach
                     </div>
                 </div>
-                <div class="container-principal-linea-interaccion-govco">
+                <div class="container-principal-linea-interaccion-govco pt-4" data-main-content-target tabindex="-1">
                     <div id="contactohorizontaluno" class="m-0 container-informacion-principal-interaccion-govco">
                         <div id="contactohorizontal" class="container-informacion-principal-campos-interaccion-govco">
                             <div class="informacion-vertical-govco">
